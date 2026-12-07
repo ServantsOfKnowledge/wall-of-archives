@@ -155,14 +155,6 @@
 "from": "https://www.filmmuseum.at/jart/prj3/filmmuseum/resources/images/favicon2/apple-icon-180x180.png",
 "src": "assets/logos/ofm.png"
 },
-"oki": {
-"from": "https://meta.wikimedia.org/static/favicon/community.ico",
-"src": "assets/logos/oki.ico"
-},
-"openspeaks": {
-"from": "https://meta.wikimedia.org/static/favicon/community.ico",
-"src": "assets/logos/openspeaks.ico"
-},
 "padma": {
 "from": "https://pad.ma/static/png/icon.png",
 "src": "assets/logos/padma.png"
@@ -170,10 +162,6 @@
 "pg": {
 "from": "https://www.gutenberg.org/gutenberg/favicon.ico",
 "src": "assets/logos/pg.ico"
-},
-"pgsl": {
-"from": "https://i0.wp.com/digitalorientalist.com/wp-content/uploads/2017/07/cropped-logobig2.jpg?fit=180%2C180&ssl=1",
-"src": "assets/logos/pgsl.jpg"
 },
 "rmrl": {
 "from": "https://www.rmrl.in/favicon.ico",

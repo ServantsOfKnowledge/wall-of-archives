@@ -11,6 +11,8 @@ import html.parser, json, os, re, sys, urllib.parse, urllib.request
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; wall-of-archives-logos/1.0)'}
 TYPES = {'image/png': 'png', 'image/x-icon': 'ico', 'image/vnd.microsoft.icon': 'ico', 'image/svg+xml': 'svg', 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/gif': 'gif'}
 MAX = 300_000
+# Their `url` is a page about them on another site, so that site's icon would be the wrong logo.
+NOT_THEIR_SITE = {'pgsl', 'openspeaks', 'oki'}
 
 
 class Icons(html.parser.HTMLParser):
@@ -52,7 +54,7 @@ def main():
     os.makedirs('assets/logos', exist_ok=True)
     out, failed = {}, []
     for a in archives:
-        if not a.get('url'):
+        if not a.get('url') or a['id'] in NOT_THEIR_SITE:
             continue
         try:
             final, _, page = get(a['url'])
