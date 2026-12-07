@@ -63,6 +63,12 @@ h2 { font: 700 1.2rem/1.2 var(--display); margin: 18px 0 8px; }
 .box .nx { margin-left: auto; color: var(--accent); font-weight: 600; white-space: nowrap; }
 .kindtag { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; }
 
+.digital { background: var(--tint); border-radius: 12px; padding: 12px 12px 14px; margin: 4px 0 8px; }
+.digital h2 { margin: 0 0 2px; color: var(--accent); }
+.digital h2 small { font: 600 13px var(--body); color: var(--muted); }
+.digital .sub { margin-bottom: 10px; }
+.digital .box { background: var(--bg); }
+
 /* map */
 .mapbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 8px 0; }
 .ws { margin-left: auto; font-size: 13px; display: flex; gap: 6px; align-items: center; min-height: 34px; }
