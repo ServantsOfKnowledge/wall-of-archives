@@ -8,12 +8,13 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const col = k => `var(--${KINDS[k] ? k : 'archive'})`;
 const px = lon => (lon + 180) / 360 * GEO.W, py = lat => (GEO.N - Math.max(GEO.S, Math.min(GEO.N, lat))) / (GEO.N - GEO.S) * GEO.H;
 const state = { kind: '', q: '', view: 'wall' };
-let A = [], DAYS = [], WORLD = [], byId = {};
+let A = [], DAYS = [], WORLD = [], byId = {}, LOGOS = {};
 
 const matches = a => (!state.kind || a.kind === state.kind) && (!state.q || [a.name, a.city, a.country, a.about, ...a.events.map(e => e.t)].join(' ').toLowerCase().includes(state.q));
 const shown = () => A.filter(matches);
 const nextMonth = a => { const now = new Date().getMonth() + 1, ms = a.events.map(e => e.m).filter(Boolean); return ms.length ? ms.sort((x, y) => ((x - now + 12) % 12) - ((y - now + 12) % 12))[0] : null; };
 const place = a => a.city === a.country ? esc(a.country) : `${esc(a.city)}, ${esc(a.country)}`;
+const logo = (a, cls) => LOGOS[a.id] ? `<img class="${cls}" src="${esc(LOGOS[a.id].src)}" alt="" loading="lazy">` : '';
 const kindTag = k => `<span class="kindtag"><i class="dot" style="background:${col(k)}"></i>${esc(KINDS[k] || 'Archive')}</span>`;
 
 function chips() {
@@ -28,7 +29,7 @@ function wall() {
   $('kpis').innerHTML = [[list.length, 'archives on the wall'], [new Set(list.map(a => a.country)).size, 'countries'], [events, 'events and ways to take part'], [WORLD.length ? WORLD.length.toLocaleString() : '—', WORLD.length ? 'archives on the world map' : 'world map layer: refreshed weekly']]
     .map(([b, s]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
   const box = a => { const m = nextMonth(a);
-    return `<button type="button" class="box" data-id="${esc(a.id)}"><span class="lbl"><span class="nm">${esc(a.name)}</span><span class="pl">${place(a)}${a.founded ? ' · since ' + esc(a.founded) : ''}</span></span><span class="ft">${kindTag(a.kind)}<span class="nx">${m ? esc(MONTHS[m - 1].slice(0, 3)) : esc(a.events.length + ' way' + (a.events.length > 1 ? 's' : '') + ' in')}</span></span></button>`; };
+    return `<button type="button" class="box" data-id="${esc(a.id)}"><span class="lbl">${logo(a, 'lg')}<span class="nm">${esc(a.name)}</span><span class="pl">${place(a)}${a.founded ? ' · since ' + esc(a.founded) : ''}</span></span><span class="ft">${kindTag(a.kind)}<span class="nx">${m ? esc(MONTHS[m - 1].slice(0, 3)) : esc(a.events.length + ' way' + (a.events.length > 1 ? 's' : '') + ' in')}</span></span></button>`; };
   // Home view (no filter, no search) leads with the digital archives in their own band; they are not repeated below.
   const home = !state.kind && !state.q, dig = home ? list.filter(a => a.kind === 'digital').sort((x, y) => x.name.localeCompare(y.name)) : [];
   const rest = home ? list.filter(a => a.kind !== 'digital') : list;
@@ -55,7 +56,7 @@ function events() {
 function detail(id) {
   const a = byId[id]; if (!a) return;
   const ev = a.events.map(e => `<li><span>${e.u ? `<a href="${esc(e.u)}">${esc(e.t)}</a>` : esc(e.t)}</span><span class="when">${esc(e.when || (e.m ? 'Usually ' + MONTHS[e.m - 1] : 'Any time'))}</span></li>`).join('');
-  $('detail-content').innerHTML = `${kindTag(a.kind)}<h2 id="d-name">${esc(a.name)}</h2><p class="meta">${place(a)}${a.founded ? ' · since ' + esc(a.founded) : ''}${a.approx ? ` · on the map at ${esc(a.approx)} level` : ''}</p><p>${esc(a.about)}</p><h5 class="vh">How to meet it</h5><ul>${ev}</ul>
+  $('detail-content').innerHTML = `${logo(a, 'dlg')}${kindTag(a.kind)}<h2 id="d-name">${esc(a.name)}</h2><p class="meta">${place(a)}${a.founded ? ' · since ' + esc(a.founded) : ''}${a.approx ? ` · on the map at ${esc(a.approx)} level` : ''}</p><p>${esc(a.about)}</p><h5 class="vh">How to meet it</h5><ul>${ev}</ul>
     <div class="links">${a.url ? `<a href="${esc(a.url)}">Official site ›</a>` : ''}<a href="https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(a.name)}">Wikipedia ›</a>${a.lat != null ? `<a href="#map" data-focus="${esc(a.id)}">Show on map ›</a>` : ''}</div>`;
   if (!$('detail').open) $('detail').showModal();
 }
@@ -156,8 +157,10 @@ document.addEventListener('click', e => {
 $('q').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); render(); });
 $('detail').addEventListener('click', e => { if (e.target === $('detail')) $('detail').close(); });
 addEventListener('hashchange', route);
+document.addEventListener('error', e => { if (e.target.tagName === 'IMG') e.target.remove(); }, true);
 
-Promise.all([fetch('data/archives.json').then(r => r.json()), fetch('data/world-archives.json').then(r => r.ok ? r.json() : { archives: [] }).catch(() => ({ archives: [] }))]).then(([wallData, world]) => {
+Promise.all([fetch('data/archives.json').then(r => r.json()), fetch('data/world-archives.json').then(r => r.ok ? r.json() : { archives: [] }).catch(() => ({ archives: [] })), fetch('data/logos.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([wallData, world, logos]) => {
+  LOGOS = logos;
   A = wallData.archives.map(a => ({ ...a, events: a.events || [] })); DAYS = wallData.days || []; WORLD = world.archives || [];
   byId = Object.fromEntries(A.map(a => [a.id, a]));
   $('n-wall').textContent = A.length; $('n-countries').textContent = new Set(A.map(a => a.country)).size;
