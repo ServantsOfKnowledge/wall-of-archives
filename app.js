@@ -10,16 +10,18 @@ const px = lon => (lon + 180) / 360 * GEO.W, py = lat => (GEO.N - Math.max(GEO.S
 const state = { kind: '', q: '', view: 'wall' };
 let A = [], DAYS = [], WORLD = [], byId = {}, LOGOS = {};
 
-const matches = a => (!state.kind || a.kind === state.kind) && (!state.q || [a.name, a.city, a.country, a.about, ...a.events.map(e => e.t)].join(' ').toLowerCase().includes(state.q));
+const matches = a => (!state.kind || a.kind === state.kind || a.own === state.kind) && (!state.q || [a.name, a.city, a.country, a.about, ...a.events.map(e => e.t)].join(' ').toLowerCase().includes(state.q));
 const shown = () => A.filter(matches);
 const nextMonth = a => { const now = new Date().getMonth() + 1, ms = a.events.map(e => e.m).filter(Boolean); return ms.length ? ms.sort((x, y) => ((x - now + 12) % 12) - ((y - now + 12) % 12))[0] : null; };
 const place = a => a.city === a.country ? esc(a.country) : `${esc(a.city)}, ${esc(a.country)}`;
 const logo = (a, cls) => LOGOS[a.id] ? `<img class="${cls}" src="${esc(LOGOS[a.id].src)}" alt="" loading="lazy">` : '';
+const ownTag = a => a.own === 'private' ? ' · private' : ' · government';
 const kindTag = k => `<span class="kindtag"><i class="dot" style="background:${col(k)}"></i>${esc(KINDS[k] || 'Archive')}</span>`;
 
 function chips() {
   const counts = {}; for (const a of A) counts[a.kind] = (counts[a.kind] || 0) + 1;
   $('kinds').innerHTML = `<button type="button" class="fchip" data-k="" aria-pressed="${!state.kind}">All <small>${A.length}</small></button>` +
+    ['government', 'private'].map(o => `<button type="button" class="fchip own" data-k="${o}" aria-pressed="${state.kind === o}">${o === 'government' ? 'Government' : 'Private'} <small>${A.filter(a => a.own === o).length}</small></button>`).join('') +
     Object.keys(KINDS).filter(k => counts[k]).map(k => `<button type="button" class="fchip" data-k="${k}" aria-pressed="${state.kind === k}"><i style="background:${col(k)}"></i>${esc(KINDS[k])} <small>${counts[k]}</small></button>`).join('');
 }
 
@@ -56,7 +58,7 @@ function events() {
 function detail(id) {
   const a = byId[id]; if (!a) return;
   const ev = a.events.map(e => `<li><span>${e.u ? `<a href="${esc(e.u)}">${esc(e.t)}</a>` : esc(e.t)}</span><span class="when">${esc(e.when || (e.m ? 'Usually ' + MONTHS[e.m - 1] : 'Any time'))}</span></li>`).join('');
-  $('detail-content').innerHTML = `${logo(a, 'dlg')}${kindTag(a.kind)}<h2 id="d-name">${esc(a.name)}</h2><p class="meta">${place(a)}${a.founded ? ' · since ' + esc(a.founded) : ''}${a.approx ? ` · on the map at ${esc(a.approx)} level` : ''}</p><p>${esc(a.about)}</p><h5 class="vh">How to meet it</h5><ul>${ev}</ul>
+  $('detail-content').innerHTML = `${logo(a, 'dlg')}${kindTag(a.kind)}<h2 id="d-name">${esc(a.name)}</h2><p class="meta">${place(a)}${a.founded ? ' · since ' + esc(a.founded) : ''}${ownTag(a)}${a.approx ? ` · on the map at ${esc(a.approx)} level` : ''}</p><p>${esc(a.about)}</p><h5 class="vh">How to meet it</h5><ul>${ev}</ul>
     <div class="links">${a.url ? `<a href="${esc(a.url)}">Official site ›</a>` : ''}<a href="https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(a.name)}">Wikipedia ›</a>${a.lat != null ? `<a href="#map" data-focus="${esc(a.id)}">Show on map ›</a>` : ''}</div>`;
   if (!$('detail').open) $('detail').showModal();
 }
@@ -170,5 +172,10 @@ Promise.all([fetch('data/archives.json').then(r => r.json()), fetch('data/world-
   $('loading').hidden = true; render(); route();
 }).catch(() => { $('loading').textContent = 'Could not load the archives. Check your connection and reload.'; });
 
+const swap = document.querySelector('.swap');
+setInterval(() => { swap.classList.add('out'); setTimeout(() => { swap.textContent = swap.textContent === 'Wall' ? 'World' : 'Wall'; swap.classList.remove('out'); }, 250); }, 3500);
+// On phones the brand row scrolls away and the tabs and chips stay pinned.
+const pin = () => { document.querySelector('.fbar').style.top = matchMedia('(max-width: 760px)').matches ? -(document.querySelector('.brand').offsetHeight + 6) + 'px' : ''; };
+addEventListener('resize', pin); pin();
 if ('serviceWorker' in navigator && window.top === window && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 }
