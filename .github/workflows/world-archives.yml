@@ -3,7 +3,7 @@ on:
   schedule: [{ cron: '23 4 * * 1' }]   # UTC, weekly
   push:
     branches: [main]
-    paths: ['tools/world_archives.py', '.github/workflows/world-archives.yml']
+    paths: ['tools/world_archives.py', 'tools/places.py', '.github/workflows/world-archives.yml']
   workflow_dispatch:
 permissions: { contents: write }
 jobs:
@@ -12,8 +12,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/world_archives.py data/world-archives.json
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install numpy && python3 tools/places.py data/world-archives.json data/archives.json
+        continue-on-error: true  # cities and states are extras: a failure here must not lose the refreshed map
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add data/world-archives.json
+          git add data/world-archives.json data/archives.json
           git diff --cached --quiet || (git commit -m 'Refresh world archives from Wikidata' && git pull --rebase && git push)
