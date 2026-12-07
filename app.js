@@ -53,7 +53,7 @@ function detail(id) {
   const a = byId[id]; if (!a) return;
   const ev = a.events.map(e => `<li><span>${e.u ? `<a href="${esc(e.u)}">${esc(e.t)}</a>` : esc(e.t)}</span><span class="when">${esc(e.when || (e.m ? 'Usually ' + MONTHS[e.m - 1] : 'Any time'))}</span></li>`).join('');
   $('detail-content').innerHTML = `${kindTag(a.kind)}<h2 id="d-name">${esc(a.name)}</h2><p class="meta">${esc(a.city)}, ${esc(a.country)}${a.founded ? ' · since ' + esc(a.founded) : ''}</p><p>${esc(a.about)}</p><h5 class="vh">How to meet it</h5><ul>${ev}</ul>
-    <div class="links">${a.url ? `<a href="${esc(a.url)}">Official site ›</a>` : ''}<a href="https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(a.name)}">Wikipedia ›</a><a href="#map" data-focus="${esc(a.id)}">Show on map ›</a></div>`;
+    <div class="links">${a.url ? `<a href="${esc(a.url)}">Official site ›</a>` : ''}<a href="https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(a.name)}">Wikipedia ›</a>${a.lat != null ? `<a href="#map" data-focus="${esc(a.id)}">Show on map ›</a>` : ''}</div>`;
   if (!$('detail').open) $('detail').showModal();
 }
 
@@ -75,7 +75,7 @@ function buildMap() {
 }
 function dots() {
   if (!built) return;
-  dotLayer.replaceChildren(...shown().map(a => { const c = node('circle', { class: 'c', cx: px(a.lon).toFixed(2), cy: py(a.lat).toFixed(2), r: 1, fill: col(a.kind), tabindex: 0, 'data-id': a.id, role: 'button', 'aria-label': `${a.name}, ${a.city}` }); return c; }));
+  dotLayer.replaceChildren(...shown().filter(a => a.lat != null).map(a => { const c = node('circle', { class: 'c', cx: px(a.lon).toFixed(2), cy: py(a.lat).toFixed(2), r: 1, fill: col(a.kind), tabindex: 0, 'data-id': a.id, role: 'button', 'aria-label': `${a.name}, ${a.city}` }); return c; }));
   setVB();
 }
 function setVB() {
@@ -90,7 +90,7 @@ function afterMove() {
   worldPath.style.strokeWidth = Math.min(4, 1.6 + k * .25) + 'px';
   worldPath.style.display = $('world-toggle').checked ? '' : 'none';
   const inside = (lat, lon) => { const x = px(lon), y = py(lat); return x >= vb.x && x <= vb.x + vb.w && y >= vb.y && y <= vb.y + vb.h; };
-  const here = shown().filter(a => inside(a.lat, a.lon)).sort((x, y) => x.name.localeCompare(y.name));
+  const here = shown().filter(a => a.lat != null && inside(a.lat, a.lon)).sort((x, y) => x.name.localeCompare(y.name));
   const w = $('world-toggle').checked ? WORLD.filter(p => inside(p[1], p[2])).length : 0;
   $('inview-title').textContent = `In view: ${here.length} on the wall${w ? `, ${w.toLocaleString()} on Wikidata` : ''}`;
   $('inview').innerHTML = here.slice(0, 80).map(a => `<li><button type="button" data-id="${esc(a.id)}"><i class="dot" style="background:${col(a.kind)}"></i>${esc(a.name)}<span>${esc(a.city)}</span></button></li>`).join('') || '<li class="empty">Zoom out or move the map.</li>';
@@ -160,7 +160,7 @@ Promise.all([fetch('data/archives.json').then(r => r.json()), fetch('data/world-
   $('n-wall').textContent = A.length; $('n-countries').textContent = new Set(A.map(a => a.country)).size;
   $('n-world').textContent = WORLD.length ? `${WORLD.length.toLocaleString()} as of ${world.retrieved}` : 'filled in by the weekly refresh';
   $('world-toggle').parentElement.hidden = !WORLD.length;
-  $('map-note').textContent = `Coloured dots are the ${A.length} archives on the wall. ${WORLD.length ? `Grey dots are the ${WORLD.length.toLocaleString()} archives on Wikidata with a location.` : 'A grey layer with every archive on Wikidata appears after the weekly refresh.'} Scroll or pinch to zoom, drag to move, tap a dot to open it.`;
+  $('map-note').textContent = `Coloured dots are the ${A.filter(a => a.lat != null).length} archives on the wall with a place (the ${A.filter(a => a.lat == null).length} online-only ones are on the wall). ${WORLD.length ? `Grey dots are the ${WORLD.length.toLocaleString()} archives on Wikidata with a location.` : 'A grey layer with every archive on Wikidata appears after the weekly refresh.'} Scroll or pinch to zoom, drag to move, tap a dot to open it.`;
   $('loading').hidden = true; render(); route();
 }).catch(() => { $('loading').textContent = 'Could not load the archives. Check your connection and reload.'; });
 
