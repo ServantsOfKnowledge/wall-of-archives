@@ -7,9 +7,17 @@
 "from": "https://archiveofindianmusic.org/assets/favicon.jpg",
 "src": "assets/logos/aim.jpg"
 },
+"alkazi": {
+"from": "https://alkazifoundation.org/wp-includes/images/w-logo-blue-white-bg.png",
+"src": "assets/logos/alkazi.png"
+},
 "anf": {
 "from": "https://www.archives-nationales.culture.gouv.fr/themes/custom/archives_nationales/favicon.ico",
 "src": "assets/logos/anf.ico"
+},
+"anz": {
+"from": "https://www.archives.govt.nz/favicon.ico",
+"src": "assets/logos/anz.ico"
 },
 "arpo": {
 "from": "https://static.wixstatic.com/media/78a647_3d97c511d6d44ec6a8d01a323de3c46b%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/78a647_3d97c511d6d44ec6a8d01a323de3c46b%7Emv2.png",
@@ -50,6 +58,10 @@
 "cf": {
 "from": "https://www.cinematheque.fr/apple-touch-icon.png",
 "src": "assets/logos/cf.png"
+},
+"corbusier": {
+"from": "https://www.fondationlecorbusier.fr/favicon.ico",
+"src": "assets/logos/corbusier.ico"
 },
 "d6": {
 "from": "https://www.districtsix.co.za/wp-content/uploads/2018/11/cropped-favicon-district-six-museum-180x180.png",
@@ -123,13 +135,25 @@
 "from": "https://i0.wp.com/massobs.org.uk/wp-content/uploads/2023/08/cropped-mass-obs-wheel-2.gif?fit=180%2C180&ssl=1",
 "src": "assets/logos/mo.gif"
 },
+"nai-ie": {
+"from": "https://nationalarchives.ie/wp-content/themes/nai/assets/favicon/apple-touch-icon.png",
+"src": "assets/logos/nai-ie.png"
+},
 "naj": {
 "from": "https://www.archives.go.jp/favicon.ico",
 "src": "assets/logos/naj.ico"
 },
+"nak": {
+"from": "https://www.archives.go.kr/next/images/favicon.ico",
+"src": "assets/logos/nak.ico"
+},
 "nara": {
 "from": "https://www.archives.gov/files/apple-icon.png",
 "src": "assets/logos/nara.png"
+},
+"nas-sg": {
+"from": "https://www.nas.gov.sg/favicon.ico",
+"src": "assets/logos/nas-sg.ico"
 },
 "ndli": {
 "from": "https://ndl.iitkgp.ac.in/favicon.ico",
@@ -151,6 +175,10 @@
 "from": "https://dhlz08bawgtqj.cloudfront.net/static/f4c546e0/images/apple-touch-icon.png",
 "src": "assets/logos/ngataonga.png"
 },
+"nrs": {
+"from": "https://www.nrscotland.gov.uk/nrs-icon.png",
+"src": "assets/logos/nrs.png"
+},
 "ofm": {
 "from": "https://www.filmmuseum.at/jart/prj3/filmmuseum/resources/images/favicon2/apple-icon-180x180.png",
 "src": "assets/logos/ofm.png"
@@ -163,6 +191,14 @@
 "from": "https://www.gutenberg.org/gutenberg/favicon.ico",
 "src": "assets/logos/pg.ico"
 },
+"ra-dk": {
+"from": "https://www.rigsarkivet.dk/wp-content/uploads/2022/08/cropped-cropped-RA-krone-favicon-180x180.png",
+"src": "assets/logos/ra-dk.png"
+},
+"ra-se": {
+"from": "https://riksarkivet.se/favicon.ico?favicon.3ftkimyhcjc4e.ico",
+"src": "assets/logos/ra-se.ico"
+},
 "rekhta": {
 "from": "https://rekhta.pc.cdn.bitgravity.com/content/images/favico.png",
 "src": "assets/logos/rekhta.png"
@@ -170,6 +206,10 @@
 "rmrl": {
 "from": "https://www.rmrl.in/favicon.ico",
 "src": "assets/logos/rmrl.ico"
+},
+"sabarmati": {
+"from": "https://gandhiashramsabarmati.org/templates/gandhiashram/favicon.ico",
+"src": "assets/logos/sabarmati.ico"
 },
 "schomburg": {
 "from": "https://www.nypl.org/favicon.ico",
