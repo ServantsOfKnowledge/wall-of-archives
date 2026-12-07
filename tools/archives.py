@@ -235,8 +235,8 @@ A = [
 ]
 
 A += [
- # Digital archives, many of them at the Open Digital Archives Conference (ODAC), Kochi, December 2026. Online-only archives have no coordinates.
- ('idaf', 'Indic Digital Archive Foundation (Granthappura)', 'digital', 'Kerala', 'India', SA, None, None, None, 'https://gpura.org',
+ # Digital archives, many of them at the Open Digital Archives Conference (ODAC), Kochi, December 2026. Archives without one home city are placed at their state or country (see APPROX).
+ ('idaf', 'Indic Digital Archive Foundation (Granthappura)', 'digital', 'Kerala', 'India', SA, 10.35, 76.5, None, 'https://gpura.org',
   'Runs Granthappura, the Kerala Digital Archive of scanned Malayalam and Kerala-related books, periodicals and documents.',
   [E('Open Digital Archives Conference (ODAC)', 'talks', 12, '5–6 December 2026, Kochi', 'https://indicarchive.org/odac-2026'), E('Read scanned books online', 'online', u='https://gpura.org')]),
  ('sok', 'Servants of Knowledge', 'digital', 'Bengaluru', 'India', SA, 12.9716, 77.5946, None, 'https://servantsofknowledge.in',
@@ -251,34 +251,34 @@ A += [
  ('malu', 'Malayalam University manuscript collection', 'library', 'Tirur', 'India', SA, 10.9140, 75.9220, 2012, None,
   'Collects, preserves and digitises palm-leaf manuscripts in Kerala.',
   [E('Palm-leaf manuscript preservation and digitisation', 'workshop')]),
- ('neiipa', 'North East India Indigenous Peoples Archives (NEIIPA)', 'digital', 'Northeast India', 'India', SA, None, None, None, 'https://neiipa.in',
+ ('neiipa', 'North East India Indigenous Peoples Archives (NEIIPA)', 'digital', 'Northeast India', 'India', SA, 25.6, 94.0, None, 'https://neiipa.in',
   'Audio and digital archive of indigenous languages, songs and oral traditions of Northeast India.',
   [E('Listen to the audio archive online', 'online', u='https://neiipa.in')]),
- ('bdhda', 'Bodo & Dimasa Heritage Digital Archive', 'community', 'Assam', 'India', SA, None, None, None, 'https://bododimasaarchive.org',
+ ('bdhda', 'Bodo & Dimasa Heritage Digital Archive', 'community', 'Assam', 'India', SA, 26.2, 92.9, None, 'https://bododimasaarchive.org',
   'Community-run digital archive of Bodo and Dimasa oral traditions, history and practices, with community access rules.',
   [E('Browse the digital heritage collection', 'online', u='https://bododimasaarchive.org/digital-heritage')]),
- ('openspeaks', 'OpenSpeaks Archives', 'sound', 'Online', 'India', SA, None, None, None, 'https://meta.wikimedia.org/wiki/OpenSpeaks/Archives',
+ ('openspeaks', 'OpenSpeaks Archives', 'sound', 'Online', 'India', SA, 20.5, 84.4, None, 'https://meta.wikimedia.org/wiki/OpenSpeaks/Archives',
   'Openly licensed audio and video recordings of Odia and indigenous languages, for documentation and language technology.',
   [E('Recordings and tools, openly licensed', 'online', u='https://meta.wikimedia.org/wiki/OpenSpeaks/Archives')]),
  ('srujanika', 'Srujanika (Odia Bibhaba)', 'digital', 'Bhubaneswar', 'India', SA, 20.2961, 85.8245, None, 'https://odiabibhaba.in',
   'Digitises rare Odia books and periodicals and makes them free to read.',
   [E('Read Odia books online', 'online', u='https://odiabibhaba.in/en/')]),
- ('pgsl', 'PG Sindhi Library', 'digital', 'Online', 'India', SA, None, None, None, 'https://digitalorientalist.com/2023/10/24/p-g-sindhi-library-a-digital-archive-for-sindhi-writing-published-in-post-partition-india-2/',
+ ('pgsl', 'PG Sindhi Library', 'digital', 'Online', 'India', SA, 22.0, 79.0, None, 'https://digitalorientalist.com/2023/10/24/p-g-sindhi-library-a-digital-archive-for-sindhi-writing-published-in-post-partition-india-2/',
   'A digital archive of Sindhi writing published in India after Partition.',
   [E('Read Sindhi books online', 'online')]),
- ('ekatra', 'Ekatra Foundation', 'digital', 'Online', 'India', SA, None, None, None, 'https://ekatrafoundation.org',
+ ('ekatra', 'Ekatra Foundation', 'digital', 'Online', 'India', SA, 22.3, 71.5, None, 'https://ekatrafoundation.org',
   'Publishes Gujarati literature in free digital editions.',
   [E('Read Gujarati books online', 'online', u='https://ekatrafoundation.org/home/article/about'), E('Volunteer on digital editions', 'volunteer', u='https://ekatrafoundation.org/home/article/getinvolved')]),
- ('milli', 'Milli Archives Foundation', 'digital', 'Online', 'India', SA, None, None, None, None,
+ ('milli', 'Milli Archives Foundation', 'digital', 'Online', 'India', SA, 21.5, 78.5, None, None,
   'Builds a network of archives across India and a shared, interlinked catalogue for them.',
   [E('Survey and network of Indian archives', 'volunteer')]),
  ('oki', 'Open Knowledge Initiatives, IIIT Hyderabad', 'digital', 'Hyderabad', 'India', SA, 17.4450, 78.3490, None, 'https://meta.wikimedia.org/wiki/OKI-IIITH',
   'Works on open knowledge in Indian languages, including digitising and publishing texts on Wikimedia projects.',
   [E('Open projects in Indian languages', 'volunteer')]),
- ('arpo', 'Arpo', 'community', 'Kerala', 'India', SA, None, None, None, 'https://arpo.in',
+ ('arpo', 'Arpo', 'community', 'Kerala', 'India', SA, 10.85, 76.27, None, 'https://arpo.in',
   'Records Kerala’s culture and history through stories, for Malayalis everywhere.',
   [E('Stories online', 'online', u='https://arpo.in')]),
- ('noolaham', 'Noolaham Foundation', 'digital', 'Sri Lanka', 'Sri Lanka', SA, None, None, 2005, 'https://noolahamfoundation.org',
+ ('noolaham', 'Noolaham Foundation', 'digital', 'Sri Lanka', 'Sri Lanka', SA, 7.87, 80.77, 2005, 'https://noolahamfoundation.org',
   'The largest digital library of Sri Lankan Tamil books, periodicals and documents.',
   [E('Read the digital library', 'online', u='https://noolaham.org')]),
  ('archivenepal', 'Archive Nepal', 'digital', 'Kathmandu', 'Nepal', SA, 27.7172, 85.3240, None, None,
@@ -287,10 +287,10 @@ A += [
  ('ndli', 'National Digital Library of India', 'digital', 'Kharagpur', 'India', SA, 22.3149, 87.3105, None, 'https://ndl.iitkgp.ac.in',
   'A national search portal for digital books, theses and archives, run by IIT Kharagpur.',
   [E('Search and read online', 'online')]),
- ('imp', 'Indian Memory Project', 'community', 'Online', 'India', SA, None, None, 2010, 'https://www.indianmemoryproject.com',
+ ('imp', 'Indian Memory Project', 'community', 'Online', 'India', SA, 22.5, 78.0, 2010, 'https://www.indianmemoryproject.com',
   'A history of the Indian subcontinent told through family photographs and letters sent in by the public.',
   [E('Send in a family photograph and its story', 'volunteer')]),
- ('padma', 'Pad.ma', 'digital', 'Online', 'India', SA, None, None, 2008, 'https://pad.ma',
+ ('padma', 'Pad.ma', 'digital', 'Online', 'India', SA, 21.8, 79.6, 2008, 'https://pad.ma',
   'An online archive of annotated video footage, mostly from South Asia.',
   [E('Watch and annotate footage', 'online')]),
  ('saada', 'South Asian American Digital Archive (SAADA)', 'community', 'Philadelphia', 'United States', NA, 39.9526, -75.1652, 2008, 'https://www.saada.org',
@@ -305,7 +305,7 @@ A += [
  ('dpla', 'Digital Public Library of America', 'digital', 'Boston', 'United States', NA, 42.3601, -71.0589, 2013, 'https://dp.la',
   'Brings together digital collections from libraries, archives and museums across the US.',
   [E('Exhibitions and primary source sets online', 'online')]),
- ('pg', 'Project Gutenberg', 'digital', 'Online', 'United States', NA, None, None, 1971, 'https://www.gutenberg.org',
+ ('pg', 'Project Gutenberg', 'digital', 'Online', 'United States', NA, 39.8, -98.6, 1971, 'https://www.gutenberg.org',
   'The oldest digital library: free ebooks of public-domain works, made by volunteers.',
   [E('Distributed Proofreaders: proofread a page a day', 'volunteer', u='https://www.pgdp.net')]),
 ]
@@ -320,12 +320,15 @@ DAYS = [
  E('Explore Your Archive (UK and Ireland)', 'day', 11),
 ]
 
+APPROX = {'idaf': 'state', 'neiipa': 'region', 'bdhda': 'state', 'arpo': 'state', 'noolaham': 'country', 'openspeaks': 'state', 'pgsl': 'country', 'ekatra': 'state', 'milli': 'country', 'imp': 'country', 'padma': 'country', 'pg': 'country'}
+
 def build(out):
     keys = 'id name kind city country region lat lon founded url about events'.split()
     rows = [dict(zip(keys, r)) for r in A]
     ids = [r['id'] for r in rows]
     assert len(ids) == len(set(ids)), 'duplicate id'
     for r in rows:
+        if r['id'] in APPROX: r['approx'] = APPROX[r['id']]
         assert (r['lat'] is None) == (r['lon'] is None) and (r['lat'] is None or (-90 <= r['lat'] <= 90 and -180 <= r['lon'] <= 180)), r['id']
         for e in r['events']:
             assert e.get('m') is None or 1 <= e['m'] <= 12, r['id']
