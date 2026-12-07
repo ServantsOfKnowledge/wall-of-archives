@@ -1,1 +1,202 @@
-{}
+{
+"aif": {
+"from": "https://arabimagefoundation.org/sites/default/files/logowhite_1.png",
+"src": "assets/logos/aif.png"
+},
+"aim": {
+"from": "https://archiveofindianmusic.org/assets/favicon.jpg",
+"src": "assets/logos/aim.jpg"
+},
+"anf": {
+"from": "https://www.archives-nationales.culture.gouv.fr/themes/custom/archives_nationales/favicon.ico",
+"src": "assets/logos/anf.ico"
+},
+"arpo": {
+"from": "https://static.wixstatic.com/media/78a647_3d97c511d6d44ec6a8d01a323de3c46b%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/78a647_3d97c511d6d44ec6a8d01a323de3c46b%7Emv2.png",
+"src": "assets/logos/arpo.png"
+},
+"asb": {
+"from": "https://www.asiaticsociety.org.in/templates/allrounder3/favicon.ico",
+"src": "assets/logos/asb.ico"
+},
+"barch": {
+"from": "https://www.bundesarchiv.de/typo3conf/ext/dreipc_bstu/Resources/Public/Frontend-BArch/media/icons/favicon/favicon-180.png",
+"src": "assets/logos/barch.png"
+},
+"bca": {
+"from": "https://assets.squarespace.com/universal/default-favicon.ico",
+"src": "assets/logos/bca.ico"
+},
+"bfi": {
+"from": "https://www.bfi.org.uk/favicon.ico",
+"src": "assets/logos/bfi.ico"
+},
+"bl": {
+"from": "https://www.bl.uk/favicon.ico?favicon.3in-xa4kp2z8f.ico",
+"src": "assets/logos/bl.ico"
+},
+"bologna": {
+"from": "https://cinetecadibologna.it/wp-content/uploads/2023/07/Favicon-Cineteca.png",
+"src": "assets/logos/bologna.png"
+},
+"bophana": {
+"from": "https://bophana.org/images/setting/logo.png",
+"src": "assets/logos/bophana.png"
+},
+"cb": {
+"from": "https://cinemateca.org.br/wp-content/uploads/2024/07/cropped-favicon-180x180.png",
+"src": "assets/logos/cb.png"
+},
+"cf": {
+"from": "https://www.cinematheque.fr/apple-touch-icon.png",
+"src": "assets/logos/cf.png"
+},
+"d6": {
+"from": "https://www.districtsix.co.za/wp-content/uploads/2018/11/cropped-favicon-district-six-museum-180x180.png",
+"src": "assets/logos/d6.png"
+},
+"dk": {
+"from": "https://www.deutsche-kinemathek.de/themes/custom/deutsche_kinemathek/dist/images/favicons/apple-touch-icon.png",
+"src": "assets/logos/dk.png"
+},
+"dovzhenko": {
+"from": "https://dovzhenkocentre.org/wp-content/uploads/2021/01/cropped-favicon_180x180-black-300x300.png",
+"src": "assets/logos/dovzhenko.png"
+},
+"dpla": {
+"from": "https://dp.la/static/favicons/apple-touch-icon.png",
+"src": "assets/logos/dpla.png"
+},
+"eap": {
+"from": "https://eap.bl.uk/themes/custom/eap/favicon.ico",
+"src": "assets/logos/eap.ico"
+},
+"ekatra": {
+"from": "https://ekatra.org/images/favicon.png",
+"src": "assets/logos/ekatra.png"
+},
+"eye": {
+"from": "https://www.eyefilm.nl/static/favicon/apple-icon-180x180.png",
+"src": "assets/logos/eye.png"
+},
+"fhf": {
+"from": "https://filmheritagefoundation.co.in/wp-content/themes/filmheritage/assets//img/favicon.png",
+"src": "assets/logos/fhf.png"
+},
+"friuli": {
+"from": "https://cinetecadelfriuli.org/app/uploads/2026/05/cropped-FAVICON-180x180.png",
+"src": "assets/logos/friuli.png"
+},
+"ia": {
+"from": "https://archive.org/offshoot_assets/apple-touch-icon.png",
+"src": "assets/logos/ia.png"
+},
+"imp": {
+"from": "https://indianmemoryproject.com/wp-content/uploads/2024/11/cropped-IMPLogo2024-180x180.png",
+"src": "assets/logos/imp.png"
+},
+"lha": {
+"from": "https://lesbianherstoryarchives.org/content/uploads/2019/06/cropped-favicon-180x180.png",
+"src": "assets/logos/lha.png"
+},
+"loc": {
+"from": "https://www.loc.gov/static/images/favicons/favicon.ico",
+"src": "assets/logos/loc.ico"
+},
+"lumiere": {
+"from": "https://www.institut-lumiere.org/build/images/favicon-static.ico",
+"src": "assets/logos/lumiere.ico"
+},
+"ma": {
+"from": "https://memoriaabierta.org.ar/favicon.ico",
+"src": "assets/logos/ma.ico"
+},
+"map": {
+"from": "https://map-india.org/wp-content/uploads/2023/01/favicon-new.png",
+"src": "assets/logos/map.png"
+},
+"mmdh": {
+"from": "https://mmdh.cl/img/icons/favicon-128x128.png",
+"src": "assets/logos/mmdh.png"
+},
+"mo": {
+"from": "https://i0.wp.com/massobs.org.uk/wp-content/uploads/2023/08/cropped-mass-obs-wheel-2.gif?fit=180%2C180&ssl=1",
+"src": "assets/logos/mo.gif"
+},
+"naj": {
+"from": "https://www.archives.go.jp/favicon.ico",
+"src": "assets/logos/naj.ico"
+},
+"nara": {
+"from": "https://www.archives.gov/files/apple-icon.png",
+"src": "assets/logos/nara.png"
+},
+"ndli": {
+"from": "https://ndl.iitkgp.ac.in/favicon.ico",
+"src": "assets/logos/ndli.ico"
+},
+"neiipa": {
+"from": "https://neiipa.in/wp-content/uploads/2023/11/cropped-NEIIPA-site-icon-180x180.png",
+"src": "assets/logos/neiipa.png"
+},
+"nfa": {
+"from": "https://www.nfa.cz/apple-touch-icon-nfa.png",
+"src": "assets/logos/nfa.png"
+},
+"nfaj": {
+"from": "https://www.nfaj.go.jp/wp-content/uploads/cropped-logo1-1.png",
+"src": "assets/logos/nfaj.png"
+},
+"ngataonga": {
+"from": "https://dhlz08bawgtqj.cloudfront.net/static/f4c546e0/images/apple-touch-icon.png",
+"src": "assets/logos/ngataonga.png"
+},
+"ofm": {
+"from": "https://www.filmmuseum.at/jart/prj3/filmmuseum/resources/images/favicon2/apple-icon-180x180.png",
+"src": "assets/logos/ofm.png"
+},
+"oki": {
+"from": "https://meta.wikimedia.org/static/favicon/community.ico",
+"src": "assets/logos/oki.ico"
+},
+"openspeaks": {
+"from": "https://meta.wikimedia.org/static/favicon/community.ico",
+"src": "assets/logos/openspeaks.ico"
+},
+"padma": {
+"from": "https://pad.ma/static/png/icon.png",
+"src": "assets/logos/padma.png"
+},
+"pg": {
+"from": "https://www.gutenberg.org/gutenberg/favicon.ico",
+"src": "assets/logos/pg.ico"
+},
+"pgsl": {
+"from": "https://i0.wp.com/digitalorientalist.com/wp-content/uploads/2017/07/cropped-logobig2.jpg?fit=180%2C180&ssl=1",
+"src": "assets/logos/pgsl.jpg"
+},
+"rmrl": {
+"from": "https://www.rmrl.in/favicon.ico",
+"src": "assets/logos/rmrl.ico"
+},
+"schomburg": {
+"from": "https://www.nypl.org/favicon.ico",
+"src": "assets/logos/schomburg.ico"
+},
+"sok": {
+"from": "https://servantsofknowledge.in/assets/icons/apple-touch-icon.png",
+"src": "assets/logos/sok.png"
+},
+"srujanika": {
+"from": "https://odiabibhaba.in/apple-icon.png?apple-icon.1o5xv-qt_z7z7.png",
+"src": "assets/logos/srujanika.png"
+},
+"tna": {
+"from": "https://www.nationalarchives.gov.uk/static/assets/images/icon-180x180.png",
+"src": "assets/logos/tna.png"
+},
+"ucla": {
+"from": "https://www.cinema.ucla.edu/icon-ucla-favicon.svg",
+"src": "assets/logos/ucla.svg"
+}
+}
