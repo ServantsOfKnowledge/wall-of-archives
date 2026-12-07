@@ -183,6 +183,10 @@
 "from": "https://www.filmmuseum.at/jart/prj3/filmmuseum/resources/images/favicon2/apple-icon-180x180.png",
 "src": "assets/logos/ofm.png"
 },
+"osa": {
+"from": "https://github.com/OpenSpeaks/archives.theofdn.org/blob/main/assets/logo.svg",
+"src": "assets/logos/osa.png"
+}, 
 "padma": {
 "from": "https://pad.ma/static/png/icon.png",
 "src": "assets/logos/padma.png"
