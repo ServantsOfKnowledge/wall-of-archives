@@ -29,6 +29,9 @@ h2 { font: 700 1.2rem/1.2 var(--display); margin: 18px 0 8px; }
 .brand b { font: 800 1.2rem/1 var(--display); white-space: nowrap; }
 .brand .home { display: flex; align-items: center; gap: 7px; text-decoration: none; color: var(--fg); }
 .brand .lgm { border-radius: 6px; }
+.swap { display: inline-block; transition: opacity .25s, transform .25s; }
+.swap.out { opacity: 0; transform: translateY(-6px); }
+.fchip.own { border-style: dashed; }
 .brand .bt { flex: 1; font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .find input { width: min(320px, 100%); height: 40px; border: 1px solid var(--line); border-radius: 999px; padding: 0 14px; background: var(--bg); font-size: 16px; }
 .tabs { display: flex; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
@@ -123,6 +126,16 @@ dialog li .when { margin-left: auto; font-size: 12.5px; color: var(--muted); whi
 .vh { font: 700 1.2rem var(--display); margin: 22px 0 4px; }
 
 @media (max-width: 760px) {
+  html, body { height: auto; overflow: visible; }
+  .app { height: auto; display: block; }
+  .fbar { position: sticky; z-index: 5; background: var(--bg); }
+  .view { display: block; }
+  .scroll-y { overflow: visible; }
+  .top { padding-top: 8px; }
+  h1 { font-size: 1.5rem; }
+  .kpis { gap: 6px; } .kpi { padding: 7px 8px; } .kpi b { font-size: 1.2rem; } .kpi span { font-size: 11px; }
+  .mapgrid { height: calc(100dvh - 150px); min-height: 440px; }
+  .box { min-height: 0; }
   .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mapgrid { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 150px; }
   .brand .bt { display: none; }
@@ -130,4 +143,4 @@ dialog li .when { margin-left: auto; font-size: 12.5px; color: var(--muted); whi
   .month { grid-template-columns: minmax(0, 1fr); }
   .shelf { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
 }
-@media (prefers-reduced-motion: reduce) { .box { transition: none; } .box:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .box, .swap { transition: none; } .box:hover { transform: none; } }

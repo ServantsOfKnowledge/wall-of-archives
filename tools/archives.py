@@ -310,6 +310,51 @@ A += [
   [E('Distributed Proofreaders: proofread a page a day', 'volunteer', u='https://www.pgdp.net')]),
 ]
 
+# Government archives: more national archives, and Indian state archives.
+A += [
+ ('nab', 'National Archives of Bangladesh', 'national', 'Dhaka', 'Bangladesh', SA, 23.7740, 90.3780, 1973, None, 'Government records of Bangladesh.', [E('Research room open to readers', 'open')]),
+ ('nap', 'National Archives of Pakistan', 'national', 'Islamabad', 'Pakistan', SA, 33.7294, 73.0931, 1973, None, 'Government records of Pakistan, with the papers of its founders.', [E('Research room open to readers', 'open')]),
+ ('nan', 'National Archives of Nepal', 'national', 'Kathmandu', 'Nepal', SA, 27.6950, 85.3160, 1967, None, 'Government records and manuscripts of Nepal, including palm-leaf and paper manuscripts.', [E('Research room open to readers', 'open')]),
+ ('tnsa', 'Tamil Nadu Archives', 'national', 'Chennai', 'India', SA, 13.0700, 80.2600, 1909, None, 'Records of the Madras Presidency and Tamil Nadu, among the oldest in India.', [E('Research room open to readers', 'open')]),
+ ('mhsa', 'Maharashtra State Archives', 'national', 'Mumbai', 'India', SA, 18.9300, 72.8330, None, None, 'Records of the Bombay Presidency and Maharashtra, in the Elphinstone College building.', [E('Research room open to readers', 'open')]),
+ ('wbsa', 'West Bengal State Archives', 'national', 'Kolkata', 'India', SA, 22.5726, 88.3639, None, None, 'Records of the Bengal Presidency and West Bengal.', [E('Research room open to readers', 'open')]),
+ ('klsa', 'Kerala State Archives', 'national', 'Thiruvananthapuram', 'India', SA, 8.5241, 76.9366, None, None, 'Records of Travancore, Cochin, Malabar and Kerala, including palm-leaf records.', [E('Research room open to readers', 'open')]),
+ ('tgsa', 'Telangana State Archives', 'national', 'Hyderabad', 'India', SA, 17.3850, 78.4867, None, None, 'Records of the Hyderabad State and Telangana, many in Persian and Urdu.', [E('Research room open to readers', 'open')]),
+ ('goaa', 'Goa State Archives', 'national', 'Panaji', 'India', SA, 15.4909, 73.8278, None, None, 'Records of Portuguese Goa and the state of Goa.', [E('Research room open to readers', 'open')]),
+ ('dla', 'Delhi Archives', 'national', 'New Delhi', 'India', SA, 28.6300, 77.2200, None, None, 'Records of the government of Delhi.', [E('Research room open to readers', 'open')]),
+ ('nas-sg', 'National Archives of Singapore', 'national', 'Singapore', 'Singapore', EA, 1.2950, 103.8490, 1968, 'https://www.nas.gov.sg', 'Government records, photographs, maps and oral histories of Singapore.', [E('Archives Online: records, photos and oral histories', 'online')]),
+ ('nak', 'National Archives of Korea', 'national', 'Daejeon', 'South Korea', EA, 36.3504, 127.3845, 1969, 'https://www.archives.go.kr', 'Records of the Korean government.', [E('Exhibitions and online records', 'exhibition')]),
+ ('sha', 'Second Historical Archives of China', 'national', 'Nanjing', 'China', EA, 32.0400, 118.8000, 1951, None, 'Records of the Republic of China governments, 1912–1949.', [E('Research access for scholars', 'open')]),
+ ('anri', 'Arsip Nasional Republik Indonesia', 'national', 'Jakarta', 'Indonesia', EA, -6.2970, 106.8260, None, None, 'National archives of Indonesia, including Dutch East India Company records.', [E('Research room open to readers', 'open')]),
+ ('ra-se', 'Riksarkivet', 'national', 'Stockholm', 'Sweden', EU, 59.3293, 18.0686, 1618, 'https://riksarkivet.se', 'The Swedish National Archives, one of the oldest public archives in the world.', [E('Arkivens dag (Archives Day)', 'day', 11), E('Digitised records free online', 'online')]),
+ ('ra-dk', 'Rigsarkivet', 'national', 'Copenhagen', 'Denmark', EU, 55.6761, 12.5683, None, 'https://www.rigsarkivet.dk', 'The Danish National Archives.', [E('Arkivernes Dag (Archives Day)', 'day', 11)]),
+ ('nai-ie', 'National Archives of Ireland', 'national', 'Dublin', 'Ireland', EU, 53.3350, -6.2650, 1988, 'https://www.nationalarchives.ie', 'Government records of Ireland, including census returns online.', [E('Census and genealogy records online', 'online')]),
+ ('nrs', 'National Records of Scotland', 'national', 'Edinburgh', 'United Kingdom', EU, 55.9533, -3.1883, 2011, 'https://www.nrscotland.gov.uk', 'Scotland’s public records, from the 12th century on, in General Register House.', [E('Talks, exhibitions and family history help', 'talks')]),
+ ('ahn', 'Archivo Histórico Nacional', 'national', 'Madrid', 'Spain', EU, 40.4400, -3.6900, 1866, None, 'Spain’s national historical archive.', [E('Documents online through PARES', 'online')]),
+ ('naz-ng', 'National Archives of Nigeria', 'national', 'Ibadan', 'Nigeria', AF, 7.4440, 3.8990, 1954, None, 'Colonial and post-independence records of Nigeria.', [E('Research room open to readers', 'open')]),
+ ('praad', 'Public Records and Archives Administration Department', 'national', 'Accra', 'Ghana', AF, 5.6037, -0.1870, None, None, 'National archives of Ghana.', [E('Research room open to readers', 'open')]),
+ ('anz', 'Archives New Zealand', 'national', 'Wellington', 'New Zealand', OC, -41.2780, 174.7770, 1957, 'https://www.archives.govt.nz', 'Government records of New Zealand, including Te Tiriti o Waitangi.', [E('Search the collection online', 'online')]),
+]
+
+# Private archives: companies, families, foundations and trusts.
+A += [
+ ('tca', 'Tata Central Archives', 'library', 'Pune', 'India', SA, 18.5300, 73.8500, 1991, None, 'Business archive of the Tata Group, from the 1860s on.', [E('Visits and research by appointment', 'open')]),
+ ('godrej', 'Godrej Archives', 'library', 'Mumbai', 'India', SA, 19.1100, 72.9300, 1997, None, 'Business archive of the Godrej Group, with exhibitions and publications.', [E('Exhibitions and research by appointment', 'exhibition')]),
+ ('alkazi', 'Alkazi Foundation for the Arts', 'art', 'New Delhi', 'India', SA, 28.5500, 77.2100, 2006, 'https://alkazifoundation.org', 'A private collection of 19th and 20th century photographs of South Asia.', [E('Exhibitions and publications', 'exhibition')]),
+ ('sabarmati', 'Sabarmati Ashram archive', 'community', 'Ahmedabad', 'India', SA, 23.0607, 72.5807, None, 'https://www.gandhiashramsabarmati.org', 'Letters, photographs and papers of Mahatma Gandhi, kept by the ashram’s memorial trust.', [E('Museum and archive open to visitors', 'open')]),
+ ('rothschild', 'The Rothschild Archive', 'library', 'London', 'United Kingdom', EU, 51.5120, -0.0890, 1978, 'https://www.rothschildarchive.org', 'Family and business papers of the Rothschilds.', [E('Research by appointment', 'open')]),
+ ('olivetti', 'Archivio Storico Olivetti', 'library', 'Ivrea', 'Italy', EU, 45.4670, 7.8770, 1998, None, 'Records of the Olivetti company and its designers, architects and writers.', [E('Research by appointment', 'open')]),
+ ('corbusier', 'Fondation Le Corbusier', 'art', 'Paris', 'France', EU, 48.8505, 2.2650, 1968, 'https://www.fondationlecorbusier.fr', 'Le Corbusier’s drawings, papers and photographs.', [E('Maison La Roche open to visitors', 'open')]),
+ ('coke', 'The Coca-Cola Company Archives', 'library', 'Atlanta', 'United States', NA, 33.7490, -84.3880, None, None, 'Corporate archive of advertising, packaging and company records.', [E('Some items on show at the World of Coca-Cola', 'exhibition')]),
+ ('benson', 'Benson Ford Research Center', 'library', 'Dearborn', 'United States', NA, 42.3030, -83.2340, None, None, 'Archives of The Henry Ford, including Ford Motor Company records.', [E('Reading room open to researchers', 'open')]),
+]
+
+# Run by a government or public body; everything else is private (foundations, trusts, companies, communities, non-profits).
+GOV = {'nai', 'nfai', 'ncbs', 'ksa', 'nasl', 'nfaj', 'naj', 'kofa', 'hkfa', 'cfa', 'bologna', 'anf', 'bfi', 'tna', 'bl', 'mo', 'eye', 'dk', 'barch', 'arolsen',
+       'nfa', 'dovzhenko', 'fe', 'agi', 'vat', 'gff', 'loc', 'nara', 'ucla', 'aaa-si', 'lac', 'cb', 'an-br', 'cineteca-mx', 'agn-mx', 'ahpn', 'nasa', 'cao',
+       'knads', 'timbuktu', 'dak', 'nfsa', 'naa', 'aiatsis', 'ifp', 'malu', 'ndli', 'eap',
+       'nab', 'nap', 'nan', 'tnsa', 'mhsa', 'wbsa', 'klsa', 'tgsa', 'goaa', 'dla', 'nas-sg', 'nak', 'sha', 'anri', 'ra-se', 'ra-dk', 'nai-ie', 'nrs', 'ahn', 'naz-ng', 'praad', 'anz'}
+
 # Days observed by archives everywhere.
 DAYS = [
  E('International Archives Week', 'day', 6, '8–12 June 2026, theme “Archives for Justice”', 'https://www.ica.org/international-archives-week/iaw2026/'),
@@ -326,9 +371,11 @@ def build(out):
     keys = 'id name kind city country region lat lon founded url about events'.split()
     rows = [dict(zip(keys, r)) for r in A]
     ids = [r['id'] for r in rows]
+    assert not (set(GOV) - set(ids)), set(GOV) - set(ids)
     assert len(ids) == len(set(ids)), 'duplicate id'
     for r in rows:
         if r['id'] in APPROX: r['approx'] = APPROX[r['id']]
+        r['own'] = 'government' if r['id'] in GOV else 'private'
         assert (r['lat'] is None) == (r['lon'] is None) and (r['lat'] is None or (-90 <= r['lat'] <= 90 and -180 <= r['lon'] <= 180)), r['id']
         for e in r['events']:
             assert e.get('m') is None or 1 <= e['m'] <= 12, r['id']
