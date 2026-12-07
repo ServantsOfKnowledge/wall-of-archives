@@ -163,6 +163,10 @@
 "from": "https://www.gutenberg.org/gutenberg/favicon.ico",
 "src": "assets/logos/pg.ico"
 },
+"rekhta": {
+"from": "https://rekhta.pc.cdn.bitgravity.com/content/images/favico.png",
+"src": "assets/logos/rekhta.png"
+},
 "rmrl": {
 "from": "https://www.rmrl.in/favicon.ico",
 "src": "assets/logos/rmrl.ico"
