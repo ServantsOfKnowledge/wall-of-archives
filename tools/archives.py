@@ -333,7 +333,7 @@ A += [
  ('ahn', 'Archivo Histórico Nacional', 'national', 'Madrid', 'Spain', EU, 40.4400, -3.6900, 1866, None, 'Spain’s national historical archive.', [E('Documents online through PARES', 'online')]),
  ('naz-ng', 'National Archives of Nigeria', 'national', 'Ibadan', 'Nigeria', AF, 7.4440, 3.8990, 1954, None, 'Colonial and post-independence records of Nigeria.', [E('Research room open to readers', 'open')]),
  ('praad', 'Public Records and Archives Administration Department', 'national', 'Accra', 'Ghana', AF, 5.6037, -0.1870, None, None, 'National archives of Ghana.', [E('Research room open to readers', 'open')]),
- ('anz', 'Archives New Zealand', 'national', 'Wellington', 'New Zealand', OC, -41.2780, 174.7770, 1957, 'https://www.archives.govt.nz', 'Government records of New Zealand, including Te Tiriti o Waitangi.', [E('Search the collection online', 'online')]),
+ ('anz', 'Archives New Zealand', 'national', 'Wellington', 'New Zealand', OC, -41.2780, 174.7770, 1957, 'https://www.archives.govt.nz', 'Government records of New Zealand. Te Tiriti o Waitangi, once kept here, has been on show at the National Library since 2017.', [E('Search the collection online', 'online')]),
 ]
 
 # Private archives: companies, families, foundations and trusts.
@@ -367,14 +367,103 @@ DAYS = [
 
 APPROX = {'idaf': 'state', 'neiipa': 'region', 'bdhda': 'state', 'arpo': 'state', 'noolaham': 'country', 'openspeaks': 'state', 'pgsl': 'country', 'ekatra': 'state', 'milli': 'country', 'imp': 'country', 'padma': 'country', 'pg': 'country'}
 
+# One "you won't believe they keep this" item per archive, for the treasure cards. Only items we are sure of; others are left out.
+TREASURE = {
+    'nai': 'The Gilgit Manuscripts, Buddhist texts on birch bark from around the 6th century, among the oldest manuscripts in India.',
+    'nfai': 'Surviving reels of Raja Harishchandra (1913), Dadasaheb Phalke’s film and India’s first feature.',
+    'fhf': 'Restorations of G. Aravindan’s Thamp and Aribam Syam Sharma’s Ishanou, both shown at Cannes Classics.',
+    'ncbs': 'The papers of Obaid Siddiqi, the founder of NCBS, who studied genes and behaviour in fruit flies.',
+    'map': 'Indian film posters and popular prints, kept alongside sculpture that is a thousand years old.',
+    'rekhta': 'Tens of thousands of Urdu books, free to read online, from rare old prints to poetry collections.',
+    'aim': 'Early 78 rpm discs, including Gauhar Jaan, who sang on India’s first gramophone recordings in 1902.',
+    'asb': 'A 14th-century manuscript of Dante’s Divine Comedy, one of the oldest in the world.',
+    'lwm': 'Letters, clothes and objects from 1971, given by the families of people who died in the war.',
+    'nasl': 'Records of the Dutch East India Company in Ceylon, from the 1600s on.',
+    'nfaj': 'Momijigari (1899), the oldest surviving Japanese film, now an Important Cultural Property.',
+    'naj': 'The original Constitution of Japan, signed in 1946.',
+    'kofa': 'Sweet Dream (1936), one of the oldest Korean films to survive, found in China in 2005.',
+    'aaa': 'The archive of Ha Bik Chuen, a Hong Kong artist who kept thousands of exhibition catalogues and photos.',
+    'bophana': 'Films, photos and sound of Cambodia, gathered after the Khmer Rouge destroyed much of the country’s image memory.',
+    'sinematek': 'Indonesia’s first film archive, set up in 1975 by the screenwriter Misbach Yusa Biran.',
+    'bologna': 'Charlie Chaplin’s films, which it restored, and a digital copy of his whole archive.',
+    'friuli': 'Le Giornate del Cinema Muto, the world’s biggest silent film festival, which it runs every October.',
+    'cf': 'Georges Méliès’ drawings and cameras, and films Henri Langlois hid from the Nazis during the Occupation.',
+    'lumiere': 'The street where the Lumière brothers filmed workers leaving their factory in 1895, for one of the first films ever shown.',
+    'anf': 'Louis XVI’s diary, where on 14 July 1789, the day the Bastille fell, he wrote “Rien” (nothing).',
+    'bfi': 'Alfred Hitchcock’s nine surviving silent films, restored as the Hitchcock 9.',
+    'tna': 'Domesday Book, the great survey of England from 1086.',
+    'bl': 'Two of the four 1215 copies of Magna Carta, and a notebook by Leonardo da Vinci.',
+    'mo': 'Diaries of ordinary people in Britain, from 1937 on. Anyone can still write one on 12 May each year.',
+    'bca': 'The papers of Black British campaigners for civil rights, in the UK’s first Black heritage centre.',
+    'eye': 'The Desmet Collection, about 900 films from a 1910s Dutch distributor, on UNESCO’s Memory of the World register.',
+    'dk': 'Marlene Dietrich’s estate: her costumes, photographs and letters.',
+    'arolsen': 'About 30 million documents on people persecuted by the Nazis, on UNESCO’s Memory of the World register.',
+    'ofm': 'One of the world’s great collections of Dziga Vertov, the Soviet filmmaker of Man with a Movie Camera.',
+    'agi': 'Letters in Christopher Columbus’s own hand, among the records of Spain’s empire in the Americas.',
+    'vat': 'The 1530 letter of English lords asking the Pope to annul Henry VIII’s marriage, with 81 wax seals, and the records of Galileo’s trial.',
+    'europeana': 'Vermeer’s Girl with a Pearl Earring in high resolution, one of millions of items from across Europe.',
+    'gff': 'Thousands of foreign films taken from Germany in 1945, kept in one of the world’s largest film archives.',
+    'loc': 'A Gutenberg Bible printed on vellum, and the books Thomas Jefferson sold to Congress.',
+    'nara': 'The Declaration of Independence, the Constitution and the Bill of Rights.',
+    'ia': 'The Wayback Machine, with over a trillion saved web pages.',
+    'moma': 'Films and papers of D. W. Griffith, one of the first great American directors.',
+    'gem': 'George Eastman’s own house, and cameras and prints from the first days of photography.',
+    'ucla': 'The Hearst Metrotone newsreels: decades of world news on film.',
+    'schomburg': 'The ashes of the poet Langston Hughes, set under the lobby floor.',
+    'lha': 'Everything is kept in a Brooklyn brownstone, run by volunteers since 1974.',
+    'aaa-si': 'Thousands of oral history interviews with American artists, free to listen to.',
+    'lac': 'The papers and recordings of the pianist Glenn Gould.',
+    'cb': 'Brazil’s largest film collection, kept going after a warehouse fire in 2021.',
+    'agn-mx': 'It is housed in Lecumberri, a former prison known as the Black Palace.',
+    'ma': 'Testimonies from Argentina’s dictatorship of 1976 to 1983.',
+    'mmdh': 'Testimonies and objects from Chile’s dictatorship of 1973 to 1990.',
+    'ahpn': 'About 80 million pages of police records, found by chance in 2005 in a disused depot.',
+    'd6': 'The old street signs of District Six, secretly kept by a worker who was told to dump them.',
+    'ctanger': 'It lives in Cinéma Rif, a 1938 cinema on Tangier’s Grand Socco.',
+    'cao': 'The films of FESPACO, Africa’s biggest film festival.',
+    'timbuktu': 'Manuscripts that were smuggled out of Timbuktu in 2012 to save them from destruction.',
+    'dak': 'Qurans from the Mamluk era, written in gold.',
+    'aif': 'Studio portraits and family photos from across the Arab world, from the 1800s on.',
+    'nfsa': 'The Story of the Kelly Gang (1906), thought to be the world’s first feature film.',
+    'naa': 'The service records of Australians who served in the First World War, free to read online.',
+    'aiatsis': 'Recordings of First Nations languages, some of them the only recordings of languages no longer spoken.',
+    'ngataonga': 'Sound and film from New Zealand’s earliest radio and television.',
+    'sok': 'Books scanned in Bengaluru and put online free, from rare old Kannada prints to science journals.',
+    'rmrl': 'About 100,000 Tamil books and magazines, collected by one man, Roja Muthiah.',
+    'ifp': 'Palm-leaf manuscripts of the Shaiva Agamas, on UNESCO’s Memory of the World register.',
+    'noolaham': 'Tamil books, magazines and newspapers from Sri Lanka, many of them the last copies left.',
+    'imp': 'Family photos sent in by people across India, each with the story behind it.',
+    'padma': 'Hours of raw, uncut footage from South Asia, searchable by what is said in it.',
+    'saada': 'Letters and photos of the first South Asian immigrants to the United States.',
+    'eap': 'Archives at risk in over 90 countries, copied and put online before they are lost.',
+    'hathi': 'Millions of digitised books from research libraries, many free to read in full.',
+    'pg': 'It began in 1971 when Michael Hart typed up the US Declaration of Independence.',
+    'tnsa': 'Records of the Madras Presidency going back to the 1600s.',
+    'klsa': 'Palm-leaf records of the kingdom of Travancore.',
+    'tgsa': 'Records of the Nizams of Hyderabad.',
+    'goaa': 'Portuguese records of Goa going back to the 1500s.',
+    'anri': 'Records of the Dutch East India Company (VOC), on UNESCO’s Memory of the World register.',
+    'nrs': 'The Declaration of Arbroath, Scotland’s 1320 letter to the Pope.',
+    'tca': 'Letters of Jamsetji Tata and the records of India’s first steel plant at Jamshedpur.',
+    'godrej': 'India’s first Indian-made typewriter, made by Godrej in 1955.',
+    'alkazi': 'Photographs of India from the 1800s, among the largest such collections anywhere.',
+    'sabarmati': 'Letters and writings of Mahatma Gandhi, kept at the ashram where he lived.',
+    'olivetti': 'The Lettera 22, the portable typewriter that is now in design museums.',
+    'corbusier': 'Le Corbusier’s drawings and plans, including those for Chandigarh.',
+    'coke': 'Haddon Sundblom’s original Santa Claus paintings. The secret formula sits in a vault next door at the World of Coca-Cola.',
+    'benson': 'Henry Ford’s own papers.',
+}
+
 def build(out):
     keys = 'id name kind city country region lat lon founded url about events'.split()
     rows = [dict(zip(keys, r)) for r in A]
     ids = [r['id'] for r in rows]
     assert not (set(GOV) - set(ids)), set(GOV) - set(ids)
     assert len(ids) == len(set(ids)), 'duplicate id'
+    assert not (set(TREASURE) - set(ids)), set(TREASURE) - set(ids)
     for r in rows:
         if r['id'] in APPROX: r['approx'] = APPROX[r['id']]
+        if r['id'] in TREASURE: r['treasure'] = TREASURE[r['id']]
         r['own'] = 'government' if r['id'] in GOV else 'private'
         assert (r['lat'] is None) == (r['lon'] is None) and (r['lat'] is None or (-90 <= r['lat'] <= 90 and -180 <= r['lon'] <= 180)), r['id']
         for e in r['events']:
