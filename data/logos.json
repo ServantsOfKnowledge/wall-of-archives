@@ -1,4 +1,8 @@
 {
+"afa": {
+"from": "https://www.asianfilmarchive.org/favicon.ico",
+"src": "assets/logos/afa.ico"
+},
 "aif": {
 "from": "https://arabimagefoundation.org/sites/default/files/logowhite_1.png",
 "src": "assets/logos/aif.png"
@@ -16,8 +20,8 @@
 "src": "assets/logos/anf.ico"
 },
 "anz": {
-"from": "https://www.archives.govt.nz/assets/favicons/android-chrome-384x384-4732aeb7b39f49c14d0363e314965c82089eaaf299e74c2c5732b2d0fe450628.png",
-"src": "assets/logos/anz.png"
+"from": "https://www.archives.govt.nz/favicon.ico",
+"src": "assets/logos/anz.ico"
 },
 "arpo": {
 "from": "https://static.wixstatic.com/media/78a647_3d97c511d6d44ec6a8d01a323de3c46b%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/78a647_3d97c511d6d44ec6a8d01a323de3c46b%7Emv2.png",
@@ -206,6 +210,10 @@
 "rmrl": {
 "from": "https://www.rmrl.in/favicon.ico",
 "src": "assets/logos/rmrl.ico"
+},
+"sabarmati": {
+"from": "https://gandhiashramsabarmati.org/templates/gandhiashram/favicon.ico",
+"src": "assets/logos/sabarmati.ico"
 },
 "schomburg": {
 "from": "https://www.nypl.org/favicon.ico",
