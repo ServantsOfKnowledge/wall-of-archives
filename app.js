@@ -1,5 +1,17 @@
 {
 const KINDS = { digital: 'Digital', film: 'Film', national: 'National and state', community: 'Community and memory', sound: 'Sound and audiovisual', science: 'Science', art: 'Art and photography', library: 'Libraries and manuscripts', religious: 'Religious', archive: 'Other archives' };
+// Wikidata files most places under the plain class (just "archive"); these sort them by words in their name, first match wins, accents stripped.
+const OTHER = 'archive', NAMED = [
+  ['film', /film|cinema|cine\b|cineteca|cinemateca|cinematheque|kinemathek|filmothek|movie|moving image|audiovis|televis|fernseh|video/i],
+  ['sound', /sound|music|musik|musica|musique|audio|radio|rundfunk|phonogram|phonothek|fonoteca|discoteca|song|jazz|opera|orchest|teatro|theat|buhne/i],
+  ['religious', /dioces|diozes|parroc|parish|pfarr|convent|monast|abbey|abbaye|abbazia|kloster|stift\b|seminar|theolog|church|chiesa|kirch|eglis|iglesia|cattedral|catedral|cathedral|kathedr|capitol|domkapitel|bistum|erzbist|vescov|arcivesc|mosque|synagog|jewish|judisch|ebraic|evangel|cathol|cattolic|kathol|protest|lutheran|methodist|baptist|presbyter|anglican|quaker|mennon|mission|frati|suore|confratern|bruderschaft|congregaz|ordine|orden\b|order of|jesuit|gesuit|francesc|franzisk|benedikt|benedettin|dominik|domenican|religio|kibbutz|kibutz|eparch|eclesi|ecclesi|hashomer/i],
+  ['national', /national|nacional|nazional|nationale|state|staat|land(es)?archiv|bundes|federal|provincial|provinc|regional|region|county|kreis|bezirk|district|departement|departamental|municipal|municip|comune di|comune|comunal|council|city|stadt|stadtarchiv|gemeente|gemeinde|ville|ciudad|citta|town|village|dorf|amt\b|government|gouvern|gobierno|governo|ministry|ministero|ministerio|ministere|parliament|parlament|senat|court|gericht|tribunal|public record|record office|landsarkiv|riksarkiv|rigsarkiv|kansallisarkisto|leveltar|archivio di stato|archivo historico (provincial|municipal|nacional)|arquivo publico|arquivo historico municipal|archives departementales|archives municipales|archives communales|generalitat|cantonal|kanton|statsarkiv|kommune|prefect|police|polizei|army|militar|military|militaer|kriegs|krieg|war\b|navy|naval|marine|hadtortenel|panstwow|estadual|comarcal|arkivcentrum|archiefdienst|ocmw|civico|metropolitan|landtag|judiciar|judicial|historical archives? of|historic archive|archivos? de \p{Lu}/iu],
+  ['science', /universi|college|hochschule|academ|akadem|accadem|institut|istituto|instituto|school|scuola|schule|escola|escuela|ecole|liceo|research|forschung|ricerca|scien|wissenschaft|observator|hospital|klinik|medic|botanic|geolog|survey|laborat|dipartimento|department|faculty|facolta|fakultat|campus|direzione didattica|istituto comprensivo/i],
+  ['library', /biblio|library|bibliothek|manuscript|handschrift|arxiu i biblioteca/i],
+  ['art', /\bart\b|\barts\b|\barte\b|kunst|artist|kunstler|architect|architekt|architett|arquitect|design|photo|foto|bild|image|picture|museum|museo|musee|galler|galerie|literatur|literar|letteratur|poet|dichter|writer|schriftsteller|autor|nachlass|fondo\b|fonds\b|papers|estate/i],
+  ['community', /community|comunit|memory|memoria|memorial|gedenk|oral|labou?r|arbeiter|gewerkschaft|union|sindacat|sindicat|women|frauen|donne|mujeres|lgbt|queer|gay|lesb|feminis|family|familie|famiglia|familia|famille|business|company|corporate|firm|unternehm|wirtschaft|economic|bank|banca|kammer|chamber|camera di commercio|ihk|gmbh|\bag\b|s\.p\.a|spa\b|srl|s\.r\.l|s\.n\.c|ltd|inc\b|redaktion|zeitung|newspaper|press|verlag|publish|editor|giornal|stampa|partei|party|partito|partido|movement|bewegung|movimento|association|associazione|asociacion|verein|society|societa|gesellschaft|club|foundation|fondazione|fundacion|stiftung|fundacao|history cent|history society|heritage|heimat|local history|historical society|genealog|diaspora|migration|emigra|immigra|indigen|first nations|aborigin|sport|calcio|football|fussball|freiherr|grafen|graf von|herzog|prinz|furst|adel\b|privat|e\.v\.|\big metall/i],
+];
+const kindOf = n => (NAMED.find(([, re]) => re.test(n.normalize('NFD').replace(/[\u0300-\u036f]/g, ''))) || [OTHER])[0];
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const NE_NAME = { 'United States': 'United States of America', 'Vatican City': 'Vatican' };
 const ANY = [['volunteer', 'Take part from home or in person'], ['online', 'Explore online'], ['open', 'Visit: reading rooms and open hours'], ['', 'Screenings, exhibitions and talks through the year']];
@@ -8,7 +20,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const col = k => `var(--${KINDS[k] ? k : 'archive'})`;
 const px = lon => (lon + 180) / 360 * GEO.W, py = lat => (GEO.N - Math.max(GEO.S, Math.min(GEO.N, lat))) / (GEO.N - GEO.S) * GEO.H;
 const state = { kind: '', q: '', view: 'wall', country: '', st: '', city: '', near: null };
-let WV = [], WC = -1, WS = -1, WI = -1, refit = false;
+let WV = [], WC = -1, WS = -1, WI = -1, WK = -1, refit = false;
 let A = [], DAYS = [], WORLD = [], byId = {}, LOGOS = {}, DECK = [];
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const shuffle = l => { for (let i = l.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [l[i], l[j]] = [l[j], l[i]]; } return l; };
@@ -35,10 +47,11 @@ const ownTag = a => a.own === 'private' ? ' · private' : ' · government';
 const kindTag = k => `<span class="kindtag"><i class="dot" style="background:${col(k)}"></i>${esc(KINDS[k] || 'Archive')}</span>`;
 
 function chips() {
-  const counts = {}; for (const a of A) counts[a.kind] = (counts[a.kind] || 0) + 1;
-  $('kinds').innerHTML = `<button type="button" class="fchip" data-k="" aria-pressed="${!state.kind}">All <small>${A.length}</small></button>` +
+  const counts = {}, onWall = new Set(A.map(a => a.wikidata)), world = WK < 0 ? [] : WORLD.filter(w => !onWall.has(w[4]));
+  for (const k of [...A.map(a => a.kind), ...world.map(w => w[WK])]) counts[k] = (counts[k] || 0) + 1;
+  $('kinds').innerHTML = `<button type="button" class="fchip" data-k="" aria-pressed="${!state.kind}">All <small>${(A.length + world.length).toLocaleString()}</small></button>` +
     ['government', 'private'].map(o => `<button type="button" class="fchip own" data-k="${o}" aria-pressed="${state.kind === o}">${o === 'government' ? 'Government' : 'Private'} <small>${A.filter(a => a.own === o).length}</small></button>`).join('') +
-    Object.keys(KINDS).filter(k => counts[k]).map(k => `<button type="button" class="fchip" data-k="${k}" aria-pressed="${state.kind === k}"><i style="background:${col(k)}"></i>${esc(KINDS[k])} <small>${counts[k]}</small></button>`).join('');
+    Object.keys(KINDS).filter(k => counts[k]).map(k => `<button type="button" class="fchip" data-k="${k}" aria-pressed="${state.kind === k}"><i style="background:${col(k)}"></i>${esc(KINDS[k])} <small>${counts[k].toLocaleString()}</small></button>`).join('');
 }
 
 function wall() {
@@ -212,8 +225,9 @@ function places() {
   $('f-state').disabled = $('f-city').disabled = !state.country;
   $('f-radius').hidden = !state.near; $('f-radius').value = state.near?.r || 25; $('f-clear').hidden = !placeOn();
 }
+function worldView() { WV = placeOn() || KINDS[state.kind] ? WORLD.filter(w => (!KINDS[state.kind] || w[WK] === state.kind) && placeOk(w[3], w[WS], w[WC], w[1], w[2])) : WORLD; }
 function placed() {
-  WV = placeOn() ? WORLD.filter(w => placeOk(w[3], w[WS], w[WC], w[1], w[2])) : WORLD;
+  worldView();
   places(); render(); worldD(); showMe();
   if (state.view === 'map') fitPlace(); else refit = placeOn();
 }
@@ -266,7 +280,23 @@ $('world-toggle').onchange = afterMove;
 new ResizeObserver(() => built && afterMove()).observe($('mapwrap'));
 
 /* ---- routing and events ---- */
-function render() { chips(); wall(); events(); dots(); }
+function render() { chips(); wall(); events(); dots(); document.querySelectorAll('.cards').forEach(hintScroll); }
+// Strips that scroll sideways get ‹ › buttons, shown only on the edge that has more; data-more names those edges.
+// The buttons are hidden from screen readers and Tab: Tab still reaches every item, and focus scrolls it into view.
+function hintScroll(strip) {
+  if (strip.dataset.more != null) return;
+  const arrows = [-1, 1].map(step => { const b = document.createElement('button'); b.type = 'button'; b.className = `more ${step < 0 ? 'prev' : 'next'}`; b.textContent = step < 0 ? '‹' : '›'; b.tabIndex = -1; b.setAttribute('aria-hidden', 'true'); b.onclick = () => strip.scrollBy({ left: step * strip.clientWidth * 0.7, behavior: 'smooth' }); return b; });
+  const update = () => {
+    if (!strip.contains(arrows[0])) strip.prepend(arrows[0]), strip.append(arrows[1]);
+    strip.dataset.more = [strip.scrollLeft > 2 && 'left', strip.scrollLeft + strip.clientWidth < strip.scrollWidth - 2 && 'right'].filter(Boolean).join(' ');
+  };
+  strip.addEventListener('scroll', update, { passive: true });
+  strip.addEventListener('focusin', e => e.target.matches(':focus-visible') && e.target.scrollIntoView({ block: 'nearest', inline: 'center' }));
+  new ResizeObserver(update).observe(strip);
+  new MutationObserver(update).observe(strip, { childList: true });
+  update();
+}
+['kinds', 'places'].forEach(id => hintScroll($(id))); hintScroll(document.querySelector('.tabs'));
 function route() {
   const h = location.hash.slice(1) || 'wall', open = h.startsWith('a-') && h.slice(2);
   state.view = ['wall', 'map', 'events', 'about'].includes(h) ? h : state.view;
@@ -283,7 +313,7 @@ document.addEventListener('click', e => {
   const s = e.target.closest('[data-stamp]'); if (s) { const id = s.dataset.stamp, add = !PASS.has(id); if (add) PASS.add(id); else PASS.delete(id); savePass(); detail(id, add); return; }
   const wb = e.target.closest('button[data-w]'); if (wb) { const w = WV.find(x => x[4] === wb.dataset.w); if (w) { toMap(); fly(px(w[2]), py(w[1]), GEO.W / 40); wpop(w); } return; }
   if (e.target.closest('#shuffle')) { shuffle(DECK); wall(); return; }
-  const k = e.target.closest('.fchip'); if (k) { state.kind = k.dataset.k; render(); return; }
+  const k = e.target.closest('.fchip'); if (k) { state.kind = k.dataset.k; worldView(); render(); worldD(); return; }
   const f = e.target.closest('[data-focus]'); if (f) { $('detail').close(); const a = byId[f.dataset.focus]; setTimeout(() => { if (!built) { buildMap(); dots(); } focus(a); }, 0); return; }
   const b = e.target.closest('button[data-id]'); if (b) { if (state.view === 'map' && b.closest('.inview')) focus(byId[b.dataset.id]); detail(b.dataset.id); }
 });
@@ -294,7 +324,8 @@ document.addEventListener('error', e => { if (e.target.tagName === 'IMG') e.targ
 
 Promise.all([fetch('data/archives.json').then(r => r.json()), fetch('data/world-archives.json').then(r => r.ok ? r.json() : { archives: [] }).catch(() => ({ archives: [] })), fetch('data/logos.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([wallData, world, logos]) => {
   LOGOS = logos;
-  A = wallData.archives.map(a => ({ ...a, events: a.events || [] })); DAYS = wallData.days || []; WORLD = world.archives || []; WV = WORLD; WC = (world.fields || []).indexOf('city'); WS = (world.fields || []).indexOf('state'); WI = (world.fields || []).indexOf('image');
+  A = wallData.archives.map(a => ({ ...a, events: a.events || [] })); DAYS = wallData.days || []; WORLD = world.archives || []; WV = WORLD; WC = (world.fields || []).indexOf('city'); WS = (world.fields || []).indexOf('state'); WI = (world.fields || []).indexOf('image'); WK = (world.fields || []).indexOf('kind');
+  if (WK >= 0) for (const w of WORLD) if (w[WK] === OTHER) w[WK] = kindOf(w[0]);
   byId = Object.fromEntries(A.map(a => [a.id, a])); DECK = shuffle(A.filter(a => a.treasure)); savePass();
   $('n-wall').textContent = A.length; $('n-countries').textContent = new Set(A.map(a => a.country)).size;
   $('n-world').textContent = WORLD.length ? `${WORLD.length.toLocaleString()} as of ${world.retrieved}` : 'filled in by the weekly refresh';
