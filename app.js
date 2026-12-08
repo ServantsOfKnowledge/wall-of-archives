@@ -67,7 +67,7 @@ function wall() {
   $('boxes').innerHTML = (home ? today() + deck() : '') + (dig.length ? `<section class="digital"><h2>Digital archives <small>${dig.length}</small></h2><p class="sub">Read, listen and watch from anywhere: archives that scan, record and publish online, many of them met at ODAC 2026 in Kochi.</p><div class="shelf">${dig.map(box).join('')}</div></section>` : '') + (list.length ? state.near ? `<h2 class="region">Nearest first <small>${list.length}</small></h2><div class="shelf">${[...list].sort((x, y) => dist(x.lat, x.lon) - dist(y.lat, y.lon)).map(box).join('')}</div>` : regions.map(r => {
     const rs = rest.filter(a => a.region === r).sort((x, y) => x.country.localeCompare(y.country) || x.name.localeCompare(y.name));
     return rs.length ? `<h2 class="region">${esc(r)} <small>${rs.length}</small></h2><div class="shelf">${rs.map(box).join('')}</div>` : '';
-  }).join('') : (placeOn() ? '<p class="empty">No archive on the wall here yet.</p>' : '<p class="empty">No archive matches. Clear the search or pick All.</p>')) + wlist();
+  }).join('') : (placeOn() ? '<p class="empty">No archive on the wall here yet.</p>' : (KINDS[state.kind] && WV.length ? '<p class="empty">None on the wall yet. The ones on Wikidata are listed below.</p>' : '<p class="empty">No archive matches. Clear the search or pick All.</p>'))) + wlist();
 }
 
 function today() {
@@ -216,9 +216,9 @@ function nearMe() {
 $('near').onclick = nearMe; $('near-me').onclick = nearMe;
 function worldD() { if (built) worldPath.setAttribute('d', WV.map(w => `M${px(w[2]).toFixed(1)} ${py(w[1]).toFixed(1)}h0`).join('')); }
 function wlist() {
-  if (!placeOn() || !WV.length) return '';
+  if (!(placeOn() || KINDS[state.kind]) || !WV.length) return '';
   const l = state.near ? [...WV].sort((x, y) => dist(x[1], x[2]) - dist(y[1], y[2])) : [...WV].sort((x, y) => x[0].localeCompare(y[0]));
-  return `<section class="wd"><h2 class="region">On Wikidata <small>${WV.length.toLocaleString()}</small></h2><ol class="wlist">${l.slice(0, 300).map(w => `<li><a href="https://www.wikidata.org/wiki/${esc(w[4])}" target="_blank" rel="noopener">${esc(w[0])}</a> <span>${esc([w[WC], w[WS]].filter(Boolean).join(', '))}${kmTag(w[1], w[2])}</span></li>`).join('')}</ol>${WV.length > 300 ? '<p class="sub">The first 300. Pick a state or a city, or open the <a href="#map">map</a>, to see the rest.</p>' : ''}</section>`;
+  return `<section class="wd"><h2 class="region">On Wikidata <small>${WV.length.toLocaleString()}</small></h2><ol class="wlist">${l.slice(0, 300).map(w => `<li><a href="https://www.wikidata.org/wiki/${esc(w[4])}" target="_blank" rel="noopener">${esc(w[0])}</a> <span>${esc([w[WC], w[WS], state.country ? '' : w[3]].filter(Boolean).join(', '))}${kmTag(w[1], w[2])}</span></li>`).join('')}</ol>${WV.length > 300 ? '<p class="sub">The first 300. Pick a state or a city, or open the <a href="#map">map</a>, to see the rest.</p>' : ''}</section>`;
 }
 function places() {
   const all = [...A.map(a => [ctry(a.country), a.state || '', cityOf(a)]), ...WORLD.map(w => [ctry(w[3]), w[WS] || '', w[WC] || ''])];
