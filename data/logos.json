@@ -7,6 +7,22 @@
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Asian_Film_Archive_logo.svg/330px-Asian_Film_Archive_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/afa.png"
 },
+"agi": {
+"from": "https://www.cultura.gob.es/.resources/templating/mcd/img/apple-touch-icon.png",
+"src": "assets/logos/agi.png"
+},
+"agn-mx": {
+"from": "https://framework-gb.cdn.gob.mx/applications/cms/favicon.png",
+"src": "assets/logos/agn-mx.png"
+},
+"ahn": {
+"from": "https://www.cultura.gob.es/.resources/templating/mcd/img/apple-touch-icon.png",
+"src": "assets/logos/ahn.png"
+},
+"ahpn": {
+"from": "https://ahpn.lib.utexas.edu/favicon.ico",
+"src": "assets/logos/ahpn.ico"
+},
 "aiatsis": {
 "from": "https://icons.duckduckgo.com/ip3/aiatsis.gov.au.ico",
 "src": "assets/logos/aiatsis.ico"
@@ -18,10 +34,6 @@
 "aim": {
 "from": "https://archiveofindianmusic.org/assets/favicon.jpg",
 "src": "assets/logos/aim.jpg"
-},
-"alkazi": {
-"from": "https://alkazifoundation.org/wp-includes/images/w-logo-blue-white-bg.png",
-"src": "assets/logos/alkazi.png"
 },
 "an-br": {
 "from": "https://www.gov.br/arquivonacional/++theme++padrao_govbr/favicons/apple-touch-icon.png",
@@ -38,6 +50,10 @@
 "anz": {
 "from": "https://www.archives.govt.nz/assets/favicons/android-chrome-384x384-4732aeb7b39f49c14d0363e314965c82089eaaf299e74c2c5732b2d0fe450628.png",
 "src": "assets/logos/anz.png"
+},
+"archivenepal": {
+"from": "https://www.archivenepal.org/favicon.png",
+"src": "assets/logos/archivenepal.png"
 },
 "arolsen": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Arolsen_Archives_Logo_black.svg/330px-Arolsen_Archives_Logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -58,6 +74,10 @@
 "bca": {
 "from": "https://assets.squarespace.com/universal/default-favicon.ico",
 "src": "assets/logos/bca.ico"
+},
+"bdhda": {
+"from": "https://icons.duckduckgo.com/ip3/bododimasaarchive.org.ico",
+"src": "assets/logos/bdhda.png"
 },
 "benson": {
 "from": "https://icons.duckduckgo.com/ip3/www.thehenryford.org.ico",
@@ -84,12 +104,16 @@
 "src": "assets/logos/cb.png"
 },
 "cf": {
-"from": "https://www.cinematheque.fr/apple-touch-icon.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cin%C3%A9math%C3%A8que_fran%C3%A7aise_logo.svg/330px-Cin%C3%A9math%C3%A8que_fran%C3%A7aise_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/cf.png"
 },
 "cineteca-mx": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cineteca_Nacional_logotipo_SVG.svg/330px-Cineteca_Nacional_logotipo_SVG.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/cineteca-mx.png"
+},
+"coke": {
+"from": "https://static-p58902-e658605.adobeaemcloud.com/4d399d415c37be5b7bc346279a4be567b0afc8bb2c4c9b8d98e83af60aab18c7/resources/favicons/apple-touch-icon.png",
+"src": "assets/logos/coke.png"
 },
 "corbusier": {
 "from": "https://www.fondationlecorbusier.fr/favicon.ico",
@@ -120,8 +144,8 @@
 "src": "assets/logos/ekatra.png"
 },
 "europeana": {
-"from": "https://icons.duckduckgo.com/ip3/www.europeana.eu.ico",
-"src": "assets/logos/europeana.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Europeana_logo_black.svg/330px-Europeana_logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/europeana.png"
 },
 "eye": {
 "from": "https://www.eyefilm.nl/static/favicon/apple-icon-180x180.png",
@@ -132,7 +156,7 @@
 "src": "assets/logos/fe.png"
 },
 "fhf": {
-"from": "https://filmheritagefoundation.co.in/wp-includes/images/w-logo-blue-white-bg.png",
+"from": "https://filmheritagefoundation.co.in/wp-content/themes/filmheritage/assets//img/favicon.png",
 "src": "assets/logos/fhf.png"
 },
 "friuli": {
@@ -142,6 +166,10 @@
 "gem": {
 "from": "https://icons.duckduckgo.com/ip3/www.eastman.org.ico",
 "src": "assets/logos/gem.png"
+},
+"gff": {
+"from": "https://academia.gosfilmofond.ru/wp-content/uploads/2025/06/cropped-%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81-2-32x32.png",
+"src": "assets/logos/gff.png"
 },
 "hathi": {
 "from": "https://icons.duckduckgo.com/ip3/www.hathitrust.org.ico",
@@ -183,6 +211,10 @@
 "from": "https://memoriaabierta.org.ar/favicon.ico",
 "src": "assets/logos/ma.ico"
 },
+"malu": {
+"from": "https://malayalamuniversity.edu.in/images/favicon/apple-touch-icon.png",
+"src": "assets/logos/malu.png"
+},
 "map": {
 "from": "https://map-india.org/wp-content/uploads/2023/01/favicon-new.png",
 "src": "assets/logos/map.png"
@@ -202,6 +234,10 @@
 "naa": {
 "from": "https://www.naa.gov.au/favicon.ico",
 "src": "assets/logos/naa.ico"
+},
+"nai": {
+"from": "https://icons.duckduckgo.com/ip3/nationalarchives.nic.in.ico",
+"src": "assets/logos/nai.png"
 },
 "nai-ie": {
 "from": "https://nationalarchives.ie/wp-content/themes/nai/assets/favicon/apple-touch-icon.png",
@@ -232,7 +268,7 @@
 "src": "assets/logos/ncbs.png"
 },
 "ndli": {
-"from": "https://ndl.iitkgp.ac.in/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/ndl.iitkgp.ac.in.ico",
 "src": "assets/logos/ndli.ico"
 },
 "neiipa": {
@@ -242,6 +278,10 @@
 "nfa": {
 "from": "https://www.nfa.cz/apple-touch-icon-nfa.png",
 "src": "assets/logos/nfa.png"
+},
+"nfai": {
+"from": "https://nfai.nfdcindia.com/images/logo1.png",
+"src": "assets/logos/nfai.png"
 },
 "nfaj": {
 "from": "https://www.nfaj.go.jp/wp-content/uploads/cropped-logo1-1.png",
@@ -318,6 +358,10 @@
 "srujanika": {
 "from": "https://odiabibhaba.in/apple-icon.png?apple-icon.1o5xv-qt_z7z7.png",
 "src": "assets/logos/srujanika.png"
+},
+"tca": {
+"from": "https://www.tatacentralarchives.com/images/apple-touch-icon-114x114.png",
+"src": "assets/logos/tca.png"
 },
 "tna": {
 "from": "https://www.nationalarchives.gov.uk/static/assets/images/icon-180x180.png",
