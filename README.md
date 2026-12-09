@@ -4,7 +4,7 @@
 
 **The world's archives on one wall and one map, with the festivals, exhibitions, open days and volunteer projects where anyone can meet them.**
 
-It is the companion to **[FilmFest Guide](https://omshivaprakash.github.io/filmfest-guide/)** and **[LitFest Guide](https://omshivaprakash.github.io/litfest-speaker-guide/)**, and is built the same way: one static site, no account, no ads, works offline after the first visit.
+It is a sister of **[Wall of Galleries](https://servantsofknowledge.github.io/wall-of-galleries/)**, **[Wall of Museums](https://servantsofknowledge.github.io/wall-of-museums/)** and **[Wall of Libraries](https://servantsofknowledge.github.io/wall-of-libraries/)**, and is built the same way: one static site, no account, no ads, works offline after the first visit.
 
 ## What you can do with it
 
