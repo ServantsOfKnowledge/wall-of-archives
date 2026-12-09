@@ -1,5 +1,7 @@
 # Wall of Archives
 
+[![Wall of Archives: a world map of the archives in the guide](assets/og.png)](https://servantsofknowledge.github.io/wall-of-archives/)
+
 **The world's archives on one wall and one map, with the festivals, exhibitions, open days and volunteer projects where anyone can meet them.**
 
 It is the companion to **[FilmFest Guide](https://omshivaprakash.github.io/filmfest-guide/)** and **[LitFest Guide](https://omshivaprakash.github.io/litfest-speaker-guide/)**, and is built the same way: one static site, no account, no ads, works offline after the first visit.
