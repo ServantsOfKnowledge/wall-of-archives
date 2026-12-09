@@ -20,8 +20,8 @@
 "src": "assets/logos/ahn.png"
 },
 "ahpn": {
-"from": "https://ahpn.lib.utexas.edu/favicon.ico",
-"src": "assets/logos/ahpn.ico"
+"from": "https://icons.duckduckgo.com/ip3/ahpn.lib.utexas.edu.ico",
+"src": "assets/logos/ahpn.png"
 },
 "aiatsis": {
 "from": "https://icons.duckduckgo.com/ip3/aiatsis.gov.au.ico",
@@ -35,8 +35,12 @@
 "from": "https://archiveofindianmusic.org/assets/favicon.jpg",
 "src": "assets/logos/aim.jpg"
 },
+"alkazi": {
+"from": "https://icons.duckduckgo.com/ip3/alkazifoundation.org.ico",
+"src": "assets/logos/alkazi.png"
+},
 "an-br": {
-"from": "https://www.gov.br/arquivonacional/++theme++padrao_govbr/favicons/apple-touch-icon.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Logo_Arquivo_Nacional_-_MGISP.svg/330px-Logo_Arquivo_Nacional_-_MGISP.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/an-br.png"
 },
 "anf": {
@@ -112,7 +116,7 @@
 "src": "assets/logos/cineteca-mx.png"
 },
 "coke": {
-"from": "https://static-p58902-e658605.adobeaemcloud.com/4d399d415c37be5b7bc346279a4be567b0afc8bb2c4c9b8d98e83af60aab18c7/resources/favicons/apple-touch-icon.png",
+"from": "https://static-p58902-e658605.adobeaemcloud.com/c1a7b7125b11806ac79425edf6e45a7ab2a091fa02b4253a4ccbe1988b8c92b8/resources/favicons/apple-touch-icon.png",
 "src": "assets/logos/coke.png"
 },
 "corbusier": {
@@ -292,7 +296,7 @@
 "src": "assets/logos/nfsa.ico"
 },
 "ngataonga": {
-"from": "https://dhlz08bawgtqj.cloudfront.net/static/f4c546e0/images/apple-touch-icon.png",
+"from": "https://dhlz08bawgtqj.cloudfront.net/static/46dc39f7/images/apple-touch-icon.png",
 "src": "assets/logos/ngataonga.png"
 },
 "nrs": {
@@ -344,7 +348,7 @@
 "src": "assets/logos/schomburg.ico"
 },
 "sha": {
-"from": "https://www.shac.net.cn/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.shac.net.cn.ico",
 "src": "assets/logos/sha.ico"
 },
 "sinematek": {
