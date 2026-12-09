@@ -52,7 +52,7 @@
 "src": "assets/logos/anri.png"
 },
 "anz": {
-"from": "https://www.archives.govt.nz/assets/favicons/android-chrome-384x384-4732aeb7b39f49c14d0363e314965c82089eaaf299e74c2c5732b2d0fe450628.png",
+"from": "https://icons.duckduckgo.com/ip3/www.archives.govt.nz.ico",
 "src": "assets/logos/anz.png"
 },
 "archivenepal": {
@@ -344,7 +344,7 @@
 "src": "assets/logos/sabarmati.ico"
 },
 "schomburg": {
-"from": "https://www.nypl.org/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.nypl.org.ico",
 "src": "assets/logos/schomburg.ico"
 },
 "sha": {
