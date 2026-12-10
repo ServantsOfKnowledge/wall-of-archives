@@ -64,7 +64,7 @@
 "src": "assets/logos/archivenepal.png"
 },
 "arolsen": {
-"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Arolsen_Archives_Logo_black.svg/330px-Arolsen_Archives_Logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"from": "https://arolsen-archives.org/content/themes/arolsen-archives-theme/dist/images/apple-touch-icon-180x180.png",
 "src": "assets/logos/arolsen.png"
 },
 "arpo": {
@@ -128,7 +128,7 @@
 "src": "assets/logos/citiesfiction.ico"
 },
 "citizensarchive": {
-"from": "https://icons.duckduckgo.com/ip3/www.citizensarchiveofindia.org.ico",
+"from": "https://www.citizensarchiveofindia.org/favicon.ico",
 "src": "assets/logos/citizensarchive.ico"
 },
 "coke": {
@@ -300,7 +300,7 @@
 "src": "assets/logos/lwm.png"
 },
 "ma": {
-"from": "https://icons.duckduckgo.com/ip3/memoriaabierta.org.ar.ico",
+"from": "https://memoriaabierta.org.ar/favicon.ico",
 "src": "assets/logos/ma.ico"
 },
 "malu": {
@@ -328,7 +328,7 @@
 "src": "assets/logos/modiarchive.ico"
 },
 "moma": {
-"from": "https://www.moma.org/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.moma.org.ico",
 "src": "assets/logos/moma.ico"
 },
 "naa": {
@@ -432,7 +432,7 @@
 "src": "assets/logos/pari.ico"
 },
 "parrikar": {
-"from": "https://www.parrikar.org/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.parrikar.org.ico",
 "src": "assets/logos/parrikar.ico"
 },
 "partition1947": {
@@ -452,7 +452,7 @@
 "src": "assets/logos/pq-toi.ico"
 },
 "ra-dk": {
-"from": "https://www.rigsarkivet.dk/wp-content/uploads/2022/08/cropped-cropped-RA-krone-favicon-180x180.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rigsarkivets_logo_2023.png/330px-Rigsarkivets_logo_2023.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/ra-dk.png"
 },
 "ra-se": {
@@ -544,7 +544,7 @@
 "src": "assets/logos/ucla.svg"
 },
 "vat": {
-"from": "https://www.archivioapostolicovaticano.va/favicon.ico",
+"from": "https://www.archivioapostolicovaticano.va/etc/designs/aav/favicon.ico",
 "src": "assets/logos/vat.ico"
 }
 }
