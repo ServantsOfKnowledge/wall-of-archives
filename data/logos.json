@@ -212,7 +212,7 @@
 "src": "assets/logos/lwm.png"
 },
 "ma": {
-"from": "https://memoriaabierta.org.ar/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/memoriaabierta.org.ar.ico",
 "src": "assets/logos/ma.ico"
 },
 "malu": {
@@ -260,7 +260,7 @@
 "src": "assets/logos/nara.png"
 },
 "nas-sg": {
-"from": "https://icons.duckduckgo.com/ip3/www.nas.gov.sg.ico",
+"from": "https://www.nas.gov.sg/favicon.ico",
 "src": "assets/logos/nas-sg.ico"
 },
 "nasl": {
@@ -274,6 +274,10 @@
 "ndli": {
 "from": "https://icons.duckduckgo.com/ip3/ndl.iitkgp.ac.in.ico",
 "src": "assets/logos/ndli.ico"
+},
+"nearchive": {
+"from": "https://static.wixstatic.com/media/ad5d85_f258738f665e4cdb842e30fe6cce1c9d%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/ad5d85_f258738f665e4cdb842e30fe6cce1c9d%7Emv2.png",
+"src": "assets/logos/nearchive.png"
 },
 "neiipa": {
 "from": "https://neiipa.in/wp-content/uploads/2023/11/cropped-NEIIPA-site-icon-180x180.png",
@@ -320,7 +324,7 @@
 "src": "assets/logos/pg.png"
 },
 "ra-dk": {
-"from": "https://www.rigsarkivet.dk/wp-content/uploads/2022/08/cropped-cropped-RA-krone-favicon-180x180.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rigsarkivets_logo_2023.png/330px-Rigsarkivets_logo_2023.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/ra-dk.png"
 },
 "ra-se": {
@@ -328,7 +332,7 @@
 "src": "assets/logos/ra-se.ico"
 },
 "rekhta": {
-"from": "https://rekhta.pc.cdn.bitgravity.com/content/images/favico.png",
+"from": "https://icons.duckduckgo.com/ip3/www.rekhta.org.ico",
 "src": "assets/logos/rekhta.png"
 },
 "rmrl": {
@@ -376,7 +380,7 @@
 "src": "assets/logos/ucla.svg"
 },
 "vat": {
-"from": "https://www.archivioapostolicovaticano.va/etc/designs/aav/favicon.ico",
+"from": "https://www.archivioapostolicovaticano.va/favicon.ico",
 "src": "assets/logos/vat.ico"
 }
 }
