@@ -22,8 +22,8 @@ A = [
  ('fhf', 'Film Heritage Foundation', 'film', 'Mumbai', 'India', SA, 19.0760, 72.8777, 2014, 'https://filmheritagefoundation.co.in',
   'A non-profit that collects, preserves and restores Indian films and film memorabilia, and trains archivists.',
   [E('Film Preservation and Restoration Workshop India', 'workshop', u='https://filmheritagefoundation.co.in/film-preservation-restoration-workshop-india-2026/'), E('Film, Paper, Photo and Film Conservation Workshop', 'workshop', u='https://filmheritagefoundation.co.in/film-paper-photo-and-film-conservation-workshop-2026/'), E('Screenings of restored classics', 'screening')]),
- ('ncbs', 'Archives at NCBS', 'science', 'Bengaluru', 'India', SA, 13.0715, 77.5803, None, 'https://archives.ncbs.res.in',
-  'A public archive of the history of science in contemporary India, at the National Centre for Biological Sciences.',
+ ('ncbs', 'History of Science in Contemporary India (HOSCI) Archives at NCBS', 'collecting', 'Bengaluru', 'India', SA, 13.0715, 77.5803, None, 'https://archives.ncbs.res.in',
+  'A public, collecting archive of the history of science in India, built from papers, photos and objects given by the public. Housed at the National Centre for Biological Sciences.',
   [E('Exhibitions, talks and public events', 'talks', u='https://www.ncbs.res.in/events/apls'), E('Education and outreach programmes', 'open', u='https://archives.ncbs.res.in/edu')]),
  ('map', 'Museum of Art & Photography (MAP)', 'art', 'Bengaluru', 'India', SA, 12.9737, 77.5975, 2011, 'https://map-india.org',
   'A museum and archive of South Asian art, photography, textiles and popular visual culture, much of it online.',
@@ -350,7 +350,7 @@ A += [
 ]
 
 # Run by a government or public body; everything else is private (foundations, trusts, companies, communities, non-profits).
-GOV = {'nai', 'nfai', 'ncbs', 'ksa', 'nasl', 'nfaj', 'naj', 'kofa', 'hkfa', 'cfa', 'bologna', 'anf', 'bfi', 'tna', 'bl', 'mo', 'eye', 'dk', 'barch', 'arolsen',
+GOV = {'nai', 'nfai', 'ksa', 'nasl', 'nfaj', 'naj', 'kofa', 'hkfa', 'cfa', 'bologna', 'anf', 'bfi', 'tna', 'bl', 'mo', 'eye', 'dk', 'barch', 'arolsen',
        'nfa', 'dovzhenko', 'fe', 'agi', 'vat', 'gff', 'loc', 'nara', 'ucla', 'aaa-si', 'lac', 'cb', 'an-br', 'cineteca-mx', 'agn-mx', 'ahpn', 'nasa', 'cao',
        'knads', 'timbuktu', 'dak', 'nfsa', 'naa', 'aiatsis', 'ifp', 'malu', 'ndli', 'eap',
        'nab', 'nap', 'nan', 'tnsa', 'mhsa', 'wbsa', 'klsa', 'tgsa', 'goaa', 'dla', 'nas-sg', 'nak', 'sha', 'anri', 'ra-se', 'ra-dk', 'nai-ie', 'nrs', 'ahn', 'naz-ng', 'praad', 'anz'}
