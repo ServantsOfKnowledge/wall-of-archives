@@ -300,7 +300,7 @@
 "src": "assets/logos/lwm.png"
 },
 "ma": {
-"from": "https://memoriaabierta.org.ar/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/memoriaabierta.org.ar.ico",
 "src": "assets/logos/ma.ico"
 },
 "malu": {
@@ -420,7 +420,7 @@
 "src": "assets/logos/olivetti.png"
 },
 "p1991": {
-"from": "https://the1991project.com/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/the1991project.com.ico",
 "src": "assets/logos/p1991.ico"
 },
 "padma": {
@@ -496,7 +496,7 @@
 "src": "assets/logos/schomburg.ico"
 },
 "sha": {
-"from": "https://icons.duckduckgo.com/ip3/www.shac.net.cn.ico",
+"from": "https://www.shac.net.cn/favicon.ico",
 "src": "assets/logos/sha.ico"
 },
 "shamsa": {
@@ -544,7 +544,7 @@
 "src": "assets/logos/ucla.svg"
 },
 "vat": {
-"from": "https://www.archivioapostolicovaticano.va/etc/designs/aav/favicon.ico",
+"from": "https://www.archivioapostolicovaticano.va/favicon.ico",
 "src": "assets/logos/vat.ico"
 }
 }
