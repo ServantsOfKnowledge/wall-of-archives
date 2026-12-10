@@ -212,7 +212,7 @@
 "src": "assets/logos/lwm.png"
 },
 "ma": {
-"from": "https://icons.duckduckgo.com/ip3/memoriaabierta.org.ar.ico",
+"from": "https://memoriaabierta.org.ar/favicon.ico",
 "src": "assets/logos/ma.ico"
 },
 "malu": {
@@ -328,7 +328,7 @@
 "src": "assets/logos/ra-se.ico"
 },
 "rekhta": {
-"from": "https://icons.duckduckgo.com/ip3/www.rekhta.org.ico",
+"from": "https://rekhta.pc.cdn.bitgravity.com/content/images/favico.png",
 "src": "assets/logos/rekhta.png"
 },
 "rmrl": {
@@ -376,7 +376,7 @@
 "src": "assets/logos/ucla.svg"
 },
 "vat": {
-"from": "https://www.archivioapostolicovaticano.va/favicon.ico",
+"from": "https://www.archivioapostolicovaticano.va/etc/designs/aav/favicon.ico",
 "src": "assets/logos/vat.ico"
 }
 }
