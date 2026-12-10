@@ -40,7 +40,7 @@
 "src": "assets/logos/alkazi.png"
 },
 "an-br": {
-"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Logo_Arquivo_Nacional_-_MGISP.svg/330px-Logo_Arquivo_Nacional_-_MGISP.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"from": "https://www.gov.br/arquivonacional/++theme++padrao_govbr/favicons/apple-touch-icon.png",
 "src": "assets/logos/an-br.png"
 },
 "anf": {
@@ -52,7 +52,7 @@
 "src": "assets/logos/anri.png"
 },
 "anz": {
-"from": "https://icons.duckduckgo.com/ip3/www.archives.govt.nz.ico",
+"from": "https://www.archives.govt.nz/assets/favicons/android-chrome-384x384-4732aeb7b39f49c14d0363e314965c82089eaaf299e74c2c5732b2d0fe450628.png",
 "src": "assets/logos/anz.png"
 },
 "archivenepal": {
@@ -60,7 +60,7 @@
 "src": "assets/logos/archivenepal.png"
 },
 "arolsen": {
-"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Arolsen_Archives_Logo_black.svg/330px-Arolsen_Archives_Logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"from": "https://arolsen-archives.org/content/themes/arolsen-archives-theme/dist/images/apple-touch-icon-180x180.png",
 "src": "assets/logos/arolsen.png"
 },
 "arpo": {
@@ -172,7 +172,7 @@
 "src": "assets/logos/gem.png"
 },
 "gff": {
-"from": "https://academia.gosfilmofond.ru/wp-content/uploads/2025/06/cropped-%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81-2-32x32.png",
+"from": "https://icons.duckduckgo.com/ip3/www.gosfilmofond.ru.ico",
 "src": "assets/logos/gff.png"
 },
 "hathi": {
@@ -212,7 +212,7 @@
 "src": "assets/logos/lwm.png"
 },
 "ma": {
-"from": "https://memoriaabierta.org.ar/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/memoriaabierta.org.ar.ico",
 "src": "assets/logos/ma.ico"
 },
 "malu": {
@@ -328,7 +328,7 @@
 "src": "assets/logos/ra-se.ico"
 },
 "rekhta": {
-"from": "https://rekhta.pc.cdn.bitgravity.com/content/images/favico.png",
+"from": "https://icons.duckduckgo.com/ip3/www.rekhta.org.ico",
 "src": "assets/logos/rekhta.png"
 },
 "rmrl": {
@@ -344,11 +344,11 @@
 "src": "assets/logos/sabarmati.ico"
 },
 "schomburg": {
-"from": "https://icons.duckduckgo.com/ip3/www.nypl.org.ico",
+"from": "https://www.nypl.org/favicon.ico",
 "src": "assets/logos/schomburg.ico"
 },
 "sha": {
-"from": "https://icons.duckduckgo.com/ip3/www.shac.net.cn.ico",
+"from": "https://www.shac.net.cn/favicon.ico",
 "src": "assets/logos/sha.ico"
 },
 "sinematek": {
