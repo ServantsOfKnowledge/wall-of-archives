@@ -21,7 +21,7 @@ Links are shareable: `#map`, `#events`, and `#a-bologna` opens one archive.
 
 ## Two layers
 
-- **The wall** (`data/archives.json`, built by `tools/archives.py`): a hand-checked list of 95 archives in 37 countries, including the digital archives at ODAC 2026 (Servants of Knowledge, Granthappura, Noolaham, Roja Muthiah Research Library, NEIIPA and others), from the National Archives of India, NFAI, Film Heritage Foundation and Archives at NCBS to Cineteca di Bologna, Arolsen Archives, the Library of Congress, Cinemateca Brasileira, District Six Museum and Ngā Taonga. Each has a short description and its events. Event months are the usual month; a date is shown only where it was checked against the organiser's page.
+- **The wall** (`data/archives.json`, built by `tools/archives.py`): a hand-checked list of 95 archives in 37 countries, including the digital archives at ODAC 2026 (Servants of Knowledge, Granthappura, Noolaham, Roja Muthiah Research Library, NEIIPA and others), from the National Archives of India, NFAI, Film Heritage Foundation and the HOSCI Archives at NCBS to Cineteca di Bologna, Arolsen Archives, the Library of Congress, Cinemateca Brasileira, District Six Museum and Ngā Taonga. Each has a short description and its events. Event months are the usual month; a date is shown only where it was checked against the organiser's page.
 - **The world map** (`data/world-archives.json`, built by `tools/world_archives.py`): every item on Wikidata that is an archive (Q166118 or any subclass) and has coordinates, refreshed weekly by `.github/workflows/world-archives.yml`. It ships empty: run the workflow once to fill it.
 
 ## Run it

@@ -7,7 +7,7 @@
   color-scheme: light dark;
   --bg: light-dark(#fff, #121416); --surface: light-dark(#f4f3ef, #1c1f22); --fg: light-dark(#1b1d22, #eceae4); --muted: light-dark(#5d626d, #a3a7ae);
   --line: light-dark(#e2dfd7, #2d3136); --accent: light-dark(#0f5f66, #5cc2c9); --tint: light-dark(#e3f1f1, #16312f); --land: light-dark(#e8e6df, #262a2e); --sea: light-dark(#f7f9f9, #15181a);
-  --film: #c2410c; --national: #1d4ed8; --community: #be185d; --sound: #7c3aed; --science: #047857; --art: #b45309; --library: #475569; --digital: #0891b2; --religious: #6b7280; --archive: #9ca3af;
+  --film: #c2410c; --national: #1d4ed8; --community: #be185d; --collecting: #65a30d; --sound: #7c3aed; --science: #047857; --art: #b45309; --library: #475569; --digital: #0891b2; --religious: #6b7280; --archive: #9ca3af;
   --display: "Fraunces", Georgia, serif; --body: "Inter", system-ui, sans-serif;
 }
 :root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }

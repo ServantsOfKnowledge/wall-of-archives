@@ -1,5 +1,5 @@
 {
-const KINDS = { digital: 'Digital', film: 'Film', national: 'National and state', community: 'Community and memory', sound: 'Sound and audiovisual', science: 'Science', art: 'Art and photography', library: 'Libraries and manuscripts', religious: 'Religious', archive: 'Other archives' };
+const KINDS = { digital: 'Digital', film: 'Film', national: 'National and state', community: 'Community and memory', collecting: 'Thematic and collecting', sound: 'Sound and audiovisual', science: 'Science', art: 'Art and photography', library: 'Libraries and manuscripts', religious: 'Religious', archive: 'Other archives' };
 // Wikidata files most places under the plain class (just "archive"); these sort them by words in their name, first match wins, accents stripped.
 const OTHER = 'archive', NAMED = [
   ['film', /film|cinema|cine\b|cineteca|cinemateca|cinematheque|kinemathek|filmothek|movie|moving image|audiovis|televis|fernseh|video/i],
