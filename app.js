@@ -38,7 +38,8 @@ const dist = (lat, lon) => state.near && lat != null ? km(state.near.lat, state.
 const kmTag = (lat, lon) => { const d = dist(lat, lon); return d == null ? '' : ` · ${d < 10 ? d.toFixed(1) : Math.round(d)} km`; };
 // Every count (chips, home stats, map headline, lists) comes from these two filters, so they always agree.
 // World rows already on the wall are dropped at load, so nothing is counted twice.
-const matches = (a, kind = state.kind) => placeOk(a.country, a.state, cityOf(a), a.approx ? null : a.lat, a.lon) && (!kind || a.kind === kind || a.own === kind) && (!state.q || [a.name, a.city, a.country, a.about, ...a.events.map(e => e.t)].join(' ').toLowerCase().includes(state.q));
+const isDig = a => a.kind === 'digital' || a.digital;  // a.digital: another kind that also holds born-digital material
+const matches = (a, kind = state.kind) => placeOk(a.country, a.state, cityOf(a), a.approx ? null : a.lat, a.lon) && (!kind || a.kind === kind || a.own === kind || (kind === 'digital' && a.digital)) && (!state.q || [a.name, a.city, a.country, a.about, ...a.events.map(e => e.t)].join(' ').toLowerCase().includes(state.q));
 const wMatches = (w, kind = state.kind) => (!kind || w[WK] === kind) && placeOk(w[3], w[WS], w[WC], w[1], w[2]) && (!state.q || w[0].toLowerCase().includes(state.q));
 const shown = () => A.filter(a => matches(a));
 const nextMonth = a => { const now = new Date().getMonth() + 1, ms = a.events.map(e => e.m).filter(Boolean); return ms.length ? ms.sort((x, y) => ((x - now + 12) % 12) - ((y - now + 12) % 12))[0] : null; };
@@ -52,7 +53,7 @@ const kindTag = k => `<span class="kindtag"><i class="dot" style="background:${c
 
 function chips() {
   const counts = {}, wall = A.filter(a => matches(a, '')), world = WORLD.filter(w => wMatches(w, ''));
-  for (const k of [...wall.map(a => a.kind), ...world.map(w => w[WK])]) counts[k] = (counts[k] || 0) + 1;
+  for (const k of [...wall.map(a => a.kind), ...wall.filter(a => a.digital).map(() => 'digital'), ...world.map(w => w[WK])]) counts[k] = (counts[k] || 0) + 1;
   $('kinds').innerHTML = `<button type="button" class="fchip" data-k="" aria-pressed="${!state.kind}">All <small>${(wall.length + world.length).toLocaleString()}</small></button>` +
     ['government', 'private'].map(o => `<button type="button" class="fchip own" data-k="${o}" aria-pressed="${state.kind === o}">${o === 'government' ? 'Government' : 'Private'} <small>${wall.filter(a => a.own === o).length}</small></button>`).join('') +
     Object.keys(KINDS).filter(k => counts[k]).map(k => `<button type="button" class="fchip" data-k="${k}" aria-pressed="${state.kind === k}"><i style="background:${col(k)}"></i>${esc(KINDS[k])} <small>${counts[k].toLocaleString()}</small></button>`).join('');
@@ -66,8 +67,8 @@ function wall() {
   const box = a => { const m = nextMonth(a);
     return `<button type="button" class="box" data-id="${esc(a.id)}"><span class="lbl">${logo(a, 'lg')}<span class="nm">${esc(a.name)}</span><span class="pl">${place(a)}${kmTag(a.approx ? null : a.lat, a.lon)}${a.founded ? ' · since ' + esc(a.founded) : ''}</span></span><span class="ft">${kindTag(a.kind)}<span class="nx">${m ? esc(MONTHS[m - 1].slice(0, 3)) : esc(a.events.length + ' way' + (a.events.length > 1 ? 's' : '') + ' in')}</span></span><span class="back" aria-hidden="true">${a.founded ? `<b>since ${esc(a.founded)}</b>` : ''}<span>${esc(a.treasure || a.about)}</span></span></button>`; };
   // Home view (no filter, no search) leads with the digital archives in their own band; they are not repeated below.
-  const home = !state.kind && !state.q && !placeOn(), dig = home ? list.filter(a => a.kind === 'digital').sort((x, y) => x.name.localeCompare(y.name)) : [];
-  const rest = home ? list.filter(a => a.kind !== 'digital') : list;
+  const home = !state.kind && !state.q && !placeOn(), dig = home ? list.filter(isDig).sort((x, y) => x.name.localeCompare(y.name)) : [];
+  const rest = home ? list.filter(a => !isDig(a)) : list;
   $('boxes').innerHTML = (home ? today() + deck() : '') + (dig.length ? `<section class="digital"><h2>Digital archives <small>${dig.length}</small></h2><p class="sub">Read, listen and watch from anywhere: archives that scan, record and publish online, many of them met at ODAC 2026 in Kochi.</p><div class="shelf">${dig.map(box).join('')}</div></section>` : '') + (list.length ? state.near ? `<h2 class="region">Nearest first <small>${list.length}</small></h2><div class="shelf">${[...list].sort((x, y) => dist(x.lat, x.lon) - dist(y.lat, y.lon)).map(box).join('')}</div>` : regions.map(r => {
     const rs = rest.filter(a => a.region === r).sort((x, y) => x.country.localeCompare(y.country) || x.name.localeCompare(y.name));
     return rs.length ? `<h2 class="region">${esc(r)} <small>${rs.length}</small></h2><div class="shelf">${rs.map(box).join('')}</div>` : '';

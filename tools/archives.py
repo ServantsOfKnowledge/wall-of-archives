@@ -355,6 +355,9 @@ GOV = {'nai', 'nfai', 'ksa', 'nasl', 'nfaj', 'naj', 'kofa', 'hkfa', 'cfa', 'bolo
        'knads', 'timbuktu', 'dak', 'nfsa', 'naa', 'aiatsis', 'ifp', 'malu', 'ndli', 'eap',
        'nab', 'nap', 'nan', 'tnsa', 'mhsa', 'wbsa', 'klsa', 'tgsa', 'goaa', 'dla', 'nas-sg', 'nak', 'sha', 'anri', 'ra-se', 'ra-dk', 'nai-ie', 'nrs', 'ahn', 'naz-ng', 'praad', 'anz'}
 
+# Another kind on the wall, but also holds born-digital material: listed with the digital archives too.
+DIGITAL_TOO = {'ncbs'}
+
 # Days observed by archives everywhere.
 DAYS = [
  E('International Archives Week', 'day', 6, '8–12 June 2026, theme “Archives for Justice”', 'https://www.ica.org/international-archives-week/iaw2026/'),
@@ -461,10 +464,12 @@ def build(out):
     assert not (set(GOV) - set(ids)), set(GOV) - set(ids)
     assert len(ids) == len(set(ids)), 'duplicate id'
     assert not (set(TREASURE) - set(ids)), set(TREASURE) - set(ids)
+    assert not (DIGITAL_TOO - set(ids)), DIGITAL_TOO - set(ids)
     for r in rows:
         if r['id'] in APPROX: r['approx'] = APPROX[r['id']]
         if r['id'] in TREASURE: r['treasure'] = TREASURE[r['id']]
         r['own'] = 'government' if r['id'] in GOV else 'private'
+        if r['id'] in DIGITAL_TOO: r['digital'] = True
         assert (r['lat'] is None) == (r['lon'] is None) and (r['lat'] is None or (-90 <= r['lat'] <= 90 and -180 <= r['lon'] <= 180)), r['id']
         for e in r['events']:
             assert e.get('m') is None or 1 <= e['m'] <= 12, r['id']
