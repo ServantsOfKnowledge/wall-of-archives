@@ -47,6 +47,10 @@
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Logo_Archives_nationales_2022_%28partenariat_Wikim%C3%A9dia%29.png/330px-Logo_Archives_nationales_2022_%28partenariat_Wikim%C3%A9dia%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/anf.png"
 },
+"angloindian": {
+"from": "http://www.angloindianarchives.com/images/favicon.png",
+"src": "assets/logos/angloindian.png"
+},
 "anri": {
 "from": "https://www.anri.go.id/images/favicon-180.png",
 "src": "assets/logos/anri.png"
@@ -60,7 +64,7 @@
 "src": "assets/logos/archivenepal.png"
 },
 "arolsen": {
-"from": "https://arolsen-archives.org/content/themes/arolsen-archives-theme/dist/images/apple-touch-icon-180x180.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Arolsen_Archives_Logo_black.svg/330px-Arolsen_Archives_Logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/arolsen.png"
 },
 "arpo": {
@@ -99,6 +103,10 @@
 "from": "https://cinetecadibologna.it/wp-content/uploads/2023/07/Favicon-Cineteca.png",
 "src": "assets/logos/bologna.png"
 },
+"bombaywalla": {
+"from": "https://images.squarespace-cdn.com/content/v1/604893466ff1451b1e5aa145/81f1f6fe-f082-49a5-94b4-d1b1a7f31fd9/favicon.ico?format=100w",
+"src": "assets/logos/bombaywalla.png"
+},
 "bophana": {
 "from": "https://bophana.org/images/setting/logo.png",
 "src": "assets/logos/bophana.png"
@@ -115,17 +123,37 @@
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cineteca_Nacional_logotipo_SVG.svg/330px-Cineteca_Nacional_logotipo_SVG.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/cineteca-mx.png"
 },
+"citiesfiction": {
+"from": "https://static.parastorage.com/client/pfavico.ico",
+"src": "assets/logos/citiesfiction.ico"
+},
+"citizensarchive": {
+"from": "https://icons.duckduckgo.com/ip3/www.citizensarchiveofindia.org.ico",
+"src": "assets/logos/citizensarchive.ico"
+},
 "coke": {
 "from": "https://static-p58902-e658605.adobeaemcloud.com/c1a7b7125b11806ac79425edf6e45a7ab2a091fa02b4253a4ccbe1988b8c92b8/resources/favicons/apple-touch-icon.png",
 "src": "assets/logos/coke.png"
+},
+"cookbook": {
+"from": "https://static.wixstatic.com/media/f1e117_3e1a30aa6efd4cd3b984671119419500%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/f1e117_3e1a30aa6efd4cd3b984671119419500%7Emv2.png",
+"src": "assets/logos/cookbook.png"
 },
 "corbusier": {
 "from": "https://www.fondationlecorbusier.fr/favicon.ico",
 "src": "assets/logos/corbusier.ico"
 },
+"crossasia": {
+"from": "https://crossasia.org/_assets/2e7daff1554d5d5aa22e45bfa38c19fe/Icons/favicon.png?1796803726",
+"src": "assets/logos/crossasia.png"
+},
 "d6": {
 "from": "https://www.districtsix.co.za/wp-content/uploads/2018/11/cropped-favicon-district-six-museum-180x180.png",
 "src": "assets/logos/d6.png"
+},
+"datah": {
+"from": "https://icons.duckduckgo.com/ip3/clac.hypotheses.org.ico",
+"src": "assets/logos/datah.png"
 },
 "dk": {
 "from": "https://www.deutsche-kinemathek.de/themes/custom/deutsche_kinemathek/dist/images/favicons/apple-touch-icon.png",
@@ -138,6 +166,10 @@
 "dpla": {
 "from": "https://dp.la/static/favicons/apple-touch-icon.png",
 "src": "assets/logos/dpla.png"
+},
+"dsal": {
+"from": "https://icons.duckduckgo.com/ip3/dsal.uchicago.edu.ico",
+"src": "assets/logos/dsal.ico"
 },
 "eap": {
 "from": "https://eap.bl.uk/themes/custom/eap/favicon.ico",
@@ -167,6 +199,10 @@
 "from": "https://cinetecadelfriuli.org/app/uploads/2026/05/cropped-FAVICON-180x180.png",
 "src": "assets/logos/friuli.png"
 },
+"gale-news": {
+"from": "https://www.gale.com/images/favicons/favicon.ico",
+"src": "assets/logos/gale-news.ico"
+},
 "gem": {
 "from": "https://icons.duckduckgo.com/ip3/www.eastman.org.ico",
 "src": "assets/logos/gem.png"
@@ -175,17 +211,61 @@
 "from": "https://icons.duckduckgo.com/ip3/www.gosfilmofond.ru.ico",
 "src": "assets/logos/gff.png"
 },
+"guftagoo": {
+"from": "https://bpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/4/705/files/2020/07/cropped-Screen-Shot-2020-06-26-at-8.20.03-AM-180x180.png",
+"src": "assets/logos/guftagoo.png"
+},
+"harappa": {
+"from": "https://www.harappa.com/sites/default/files/favicon_0.ico",
+"src": "assets/logos/harappa.ico"
+},
 "hathi": {
 "from": "https://icons.duckduckgo.com/ip3/www.hathitrust.org.ico",
 "src": "assets/logos/hathi.png"
+},
+"hicky": {
+"from": "https://icons.duckduckgo.com/ip3/digi.ub.uni-heidelberg.de.ico",
+"src": "assets/logos/hicky.ico"
+},
+"historypics": {
+"from": "https://icons.duckduckgo.com/ip3/x.com.ico",
+"src": "assets/logos/historypics.ico"
 },
 "ia": {
 "from": "https://archive.org/offshoot_assets/apple-touch-icon.png",
 "src": "assets/logos/ia.png"
 },
+"ideasofindia": {
+"from": "https://www.ideasofindia.org/wp-content/uploads/2018/08/cropped-Copy-of-Independent-Hindustan-Vol-1-1920-1921_Page_01_Image_0001-e1535609169829-180x180.jpg",
+"src": "assets/logos/ideasofindia.jpg"
+},
+"ie-archive": {
+"from": "https://icons.duckduckgo.com/ip3/news.google.com.ico",
+"src": "assets/logos/ie-archive.png"
+},
+"illinois-sa": {
+"from": "https://cdn.brand.illinois.edu/favicon.ico",
+"src": "assets/logos/illinois-sa.ico"
+},
 "imp": {
 "from": "https://indianmemoryproject.com/wp-content/uploads/2024/11/cropped-IMPLogo2024-180x180.png",
 "src": "assets/logos/imp.png"
+},
+"indiancinema": {
+"from": "https://indiancine.ma/static/png/icon.png",
+"src": "assets/logos/indiancinema.png"
+},
+"itihaasa": {
+"from": "https://itihaasa.com/public/images/favicon.png?v=1.1",
+"src": "assets/logos/itihaasa.png"
+},
+"kabir": {
+"from": "https://ajabshahar.com/user/img/common/icons/favicon.ico",
+"src": "assets/logos/kabir.ico"
+},
+"kanoon": {
+"from": "https://indiankanoon.org/static/icons/ios/144.png",
+"src": "assets/logos/kanoon.png"
 },
 "kofa": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Korean_Film_Archive_logo.svg/330px-Korean_Film_Archive_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -195,9 +275,17 @@
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Library_and_Archives_Canada_Logo.svg/330px-Library_and_Archives_Canada_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/lac.png"
 },
+"ladakharch": {
+"from": "https://ladakharchaeology.com/wp-content/uploads/2022/11/logo-smooth-xs-sq.png?w=180",
+"src": "assets/logos/ladakharch.png"
+},
 "lha": {
 "from": "https://lesbianherstoryarchives.org/content/uploads/2019/06/cropped-favicon-180x180.png",
 "src": "assets/logos/lha.png"
+},
+"livingwaters": {
+"from": "https://icons.duckduckgo.com/ip3/www.livingwatersmuseum.org.ico",
+"src": "assets/logos/livingwaters.ico"
 },
 "loc": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Logo_of_the_United_States_Library_of_Congress.svg/330px-Logo_of_the_United_States_Library_of_Congress.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -227,12 +315,20 @@
 "from": "https://mmdh.cl/img/icons/favicon-128x128.png",
 "src": "assets/logos/mmdh.png"
 },
+"mmm": {
+"from": "https://museumofmaterialmemory.com/wp-content/uploads/2024/02/cropped-MoMM_Final-Logo_RGB-06-180x180.png",
+"src": "assets/logos/mmm.png"
+},
 "mo": {
 "from": "https://i0.wp.com/massobs.org.uk/wp-content/uploads/2023/08/cropped-mass-obs-wheel-2.gif?fit=180%2C180&ssl=1",
 "src": "assets/logos/mo.gif"
 },
+"modiarchive": {
+"from": "https://icons.duckduckgo.com/ip3/x.com.ico",
+"src": "assets/logos/modiarchive.ico"
+},
 "moma": {
-"from": "https://icons.duckduckgo.com/ip3/www.moma.org.ico",
+"from": "https://www.moma.org/favicon.ico",
 "src": "assets/logos/moma.ico"
 },
 "naa": {
@@ -259,8 +355,12 @@
 "from": "https://www.archives.gov/files/apple-icon.png",
 "src": "assets/logos/nara.png"
 },
+"narmada": {
+"from": "https://oralhistorynarmada.in/wp-content/uploads/2019/11/cropped-ohn-fav-icon-1-180x180.png",
+"src": "assets/logos/narmada.png"
+},
 "nas-sg": {
-"from": "https://www.nas.gov.sg/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.nas.gov.sg.ico",
 "src": "assets/logos/nas-sg.ico"
 },
 "nasl": {
@@ -278,6 +378,10 @@
 "nearchive": {
 "from": "https://static.wixstatic.com/media/ad5d85_f258738f665e4cdb842e30fe6cce1c9d%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/ad5d85_f258738f665e4cdb842e30fe6cce1c9d%7Emv2.png",
 "src": "assets/logos/nearchive.png"
+},
+"nehruarchive": {
+"from": "https://icons.duckduckgo.com/ip3/nehruarchive.in.ico",
+"src": "assets/logos/nehruarchive.png"
 },
 "neiipa": {
 "from": "https://neiipa.in/wp-content/uploads/2023/11/cropped-NEIIPA-site-icon-180x180.png",
@@ -315,24 +419,52 @@
 "from": "https://www.archiviostoricolivetti.it/wp-content/uploads/2024/10/cropped-Archivi_Olivetti_Favicon-1-180x180.png",
 "src": "assets/logos/olivetti.png"
 },
+"p1991": {
+"from": "https://the1991project.com/favicon.ico",
+"src": "assets/logos/p1991.ico"
+},
 "padma": {
 "from": "https://pad.ma/static/png/icon.png",
 "src": "assets/logos/padma.png"
+},
+"pari": {
+"from": "https://ruralindiaonline.org/favicon.ico?favicon.0lvc4a1x.tcqk.ico",
+"src": "assets/logos/pari.ico"
+},
+"parrikar": {
+"from": "https://www.parrikar.org/favicon.ico",
+"src": "assets/logos/parrikar.ico"
+},
+"partition1947": {
+"from": "https://1947partitionarchive.org.in/wp-content/uploads/2024/05/favicon.png",
+"src": "assets/logos/partition1947.png"
 },
 "pg": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Project_Gutenberg_logo.svg/330px-Project_Gutenberg_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/pg.png"
 },
+"pq-ht": {
+"from": "https://about.proquest.com/globalassets/proquest/media/images/icon/iconography/clarivate-favicon.ico",
+"src": "assets/logos/pq-ht.ico"
+},
+"pq-toi": {
+"from": "https://about.proquest.com/globalassets/proquest/media/images/icon/iconography/clarivate-favicon.ico",
+"src": "assets/logos/pq-toi.ico"
+},
 "ra-dk": {
-"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rigsarkivets_logo_2023.png/330px-Rigsarkivets_logo_2023.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"from": "https://www.rigsarkivet.dk/wp-content/uploads/2022/08/cropped-cropped-RA-krone-favicon-180x180.png",
 "src": "assets/logos/ra-dk.png"
 },
 "ra-se": {
 "from": "https://riksarkivet.se/favicon.ico?favicon.3ftkimyhcjc4e.ico",
 "src": "assets/logos/ra-se.ico"
 },
+"rarebook": {
+"from": "https://www.rarebooksocietyofindia.org/square_logo.jpg",
+"src": "assets/logos/rarebook.jpg"
+},
 "rekhta": {
-"from": "https://icons.duckduckgo.com/ip3/www.rekhta.org.ico",
+"from": "https://rekhta.pc.cdn.bitgravity.com/content/images/favico.png",
 "src": "assets/logos/rekhta.png"
 },
 "rmrl": {
@@ -347,13 +479,37 @@
 "from": "https://www.gandhiashramsabarmati.org/templates/gandhiashram/favicon.ico",
 "src": "assets/logos/sabarmati.ico"
 },
+"sahapedia": {
+"from": "https://www.sahapedia.org/sites/default/files/logo_small.jpg",
+"src": "assets/logos/sahapedia.jpg"
+},
+"san": {
+"from": "https://www.eastview.com/wp-content/uploads/2020/06/east-view-favicon.png",
+"src": "assets/logos/san.png"
+},
+"saoa": {
+"from": "https://icons.duckduckgo.com/ip3/www.jstor.org.ico",
+"src": "assets/logos/saoa.ico"
+},
 "schomburg": {
 "from": "https://www.nypl.org/favicon.ico",
 "src": "assets/logos/schomburg.ico"
 },
 "sha": {
-"from": "https://www.shac.net.cn/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.shac.net.cn.ico",
 "src": "assets/logos/sha.ico"
+},
+"shamsa": {
+"from": "https://zenodo.org/static/apple-touch-icon-180.png",
+"src": "assets/logos/shamsa.png"
+},
+"shijualex": {
+"from": "https://publicarchives.wordpress.com/wp-content/uploads/2017/03/cropped-cropped-blog-banner1.jpg?w=180",
+"src": "assets/logos/shijualex.jpg"
+},
+"sidhela": {
+"from": "https://dspace.cus.ac.in/jspui/favicon.ico",
+"src": "assets/logos/sidhela.ico"
 },
 "sinematek": {
 "from": "http://www.sinematekindonesia.com/assets/img/favicon.svg",
@@ -366,6 +522,14 @@
 "srujanika": {
 "from": "https://odiabibhaba.in/apple-icon.png?apple-icon.1o5xv-qt_z7z7.png",
 "src": "assets/logos/srujanika.png"
+},
+"statestories": {
+"from": "https://static.wixstatic.com/media/a2265c_083d2fb4faf04455bd6d6dca2fab8589%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/a2265c_083d2fb4faf04455bd6d6dca2fab8589%7Emv2.jpg",
+"src": "assets/logos/statestories.jpg"
+},
+"tasveerghar": {
+"from": "https://www.tasveergharindia.net/assets_front/favicon.ico",
+"src": "assets/logos/tasveerghar.ico"
 },
 "tca": {
 "from": "https://www.tatacentralarchives.com/images/apple-touch-icon-114x114.png",
