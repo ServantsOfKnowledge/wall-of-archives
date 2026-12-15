@@ -108,7 +108,7 @@ function wall() {
   $('boxes').innerHTML = (home ? today() + deck() : '') + (dig.length ? `<section class="digital"><h2>Digital archives <small>${dig.length}</small></h2><p class="sub">Read, listen and watch from anywhere: archives that scan, record and publish online, many of them met at ODAC 2026 in Kochi.</p><div class="shelf">${dig.map(box).join('')}</div></section>` : '') + (list.length ? state.near ? `<h2 class="region">Nearest first <small>${list.length}</small></h2><div class="shelf">${[...list].sort((x, y) => dist(x.lat, x.lon) - dist(y.lat, y.lon)).map(box).join('')}</div>` : regions.map(r => {
     const rs = rest.filter(a => a.region === r).sort((x, y) => x.country.localeCompare(y.country) || x.name.localeCompare(y.name));
     return rs.length ? `<h2 class="region">${esc(r)} <small>${rs.length}</small></h2><div class="shelf">${rs.map(box).join('')}</div>` : '';
-  }).join('') : (placeOn() ? '<p class="empty">No archive on the wall here yet.</p>' : (KINDS[state.kind] && WV.length ? '<p class="empty">None on the wall yet. The ones on Wikidata are listed below.</p>' : '<p class="empty">No archive matches. Clear the search or pick All.</p>'))) + wlist();
+  }).join('') : (placeOn() ? '<p class="empty">No archive on the wall here yet.</p>' : (KINDS[state.kind] && WV.length ? '<p class="empty">None on the wall yet. The ones on Wikidata are listed below.</p>' : '<p class="empty">No archive matches. Clear the search or pick All.' + (state.q ? ` Missing it? <a href="https://github.com/servantsofknowledge/wall-of-archives/issues/new?template=missing-place.yml&name=${encodeURIComponent(state.q)}&title=${encodeURIComponent('Add: ' + state.q)}" target="_blank" rel="noopener">Add a missing place</a>.` : '') + '</p>'))) + wlist();
   wiki();
 }
 
