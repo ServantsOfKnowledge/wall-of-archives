@@ -20,8 +20,8 @@
 "src": "assets/logos/ahn.png"
 },
 "ahpn": {
-"from": "https://ahpn.lib.utexas.edu/favicon.ico",
-"src": "assets/logos/ahpn.ico"
+"from": "https://icons.duckduckgo.com/ip3/ahpn.lib.utexas.edu.ico",
+"src": "assets/logos/ahpn.png"
 },
 "aiatsis": {
 "from": "https://icons.duckduckgo.com/ip3/aiatsis.gov.au.ico",
@@ -105,7 +105,7 @@
 },
 "bombaywalla": {
 "from": "https://images.squarespace-cdn.com/content/v1/604893466ff1451b1e5aa145/81f1f6fe-f082-49a5-94b4-d1b1a7f31fd9/favicon.ico?format=100w",
-"src": "assets/logos/bombaywalla.webp"
+"src": "assets/logos/bombaywalla.png"
 },
 "bophana": {
 "from": "https://bophana.org/images/setting/logo.png",
@@ -132,7 +132,7 @@
 "src": "assets/logos/citizensarchive.ico"
 },
 "coke": {
-"from": "https://static-p58902-e658605.adobeaemcloud.com/c1a7b7125b11806ac79425edf6e45a7ab2a091fa02b4253a4ccbe1988b8c92b8/resources/favicons/apple-touch-icon.png",
+"from": "https://static-p58902-e658605.adobeaemcloud.com/d59f5e13a88ac9e553678b992beae3de6ef080dd751efe7891abaa01587f440e/resources/favicons/apple-touch-icon.png",
 "src": "assets/logos/coke.png"
 },
 "cookbook": {
@@ -144,7 +144,7 @@
 "src": "assets/logos/corbusier.ico"
 },
 "crossasia": {
-"from": "https://crossasia.org/_assets/2e7daff1554d5d5aa22e45bfa38c19fe/Icons/favicon.png?1796803726",
+"from": "https://crossasia.org/_assets/2e7daff1554d5d5aa22e45bfa38c19fe/Icons/favicon.png?1797344096",
 "src": "assets/logos/crossasia.png"
 },
 "d6": {
@@ -300,7 +300,7 @@
 "src": "assets/logos/lwm.png"
 },
 "ma": {
-"from": "https://icons.duckduckgo.com/ip3/memoriaabierta.org.ar.ico",
+"from": "https://memoriaabierta.org.ar/favicon.ico",
 "src": "assets/logos/ma.ico"
 },
 "malu": {
@@ -328,7 +328,7 @@
 "src": "assets/logos/modiarchive.ico"
 },
 "moma": {
-"from": "https://www.moma.org/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.moma.org.ico",
 "src": "assets/logos/moma.ico"
 },
 "naa": {
@@ -360,7 +360,7 @@
 "src": "assets/logos/narmada.png"
 },
 "nas-sg": {
-"from": "https://icons.duckduckgo.com/ip3/www.nas.gov.sg.ico",
+"from": "https://www.nas.gov.sg/favicon.ico",
 "src": "assets/logos/nas-sg.ico"
 },
 "nasl": {
@@ -372,7 +372,7 @@
 "src": "assets/logos/ncbs.png"
 },
 "ndli": {
-"from": "https://icons.duckduckgo.com/ip3/ndl.iitkgp.ac.in.ico",
+"from": "https://ndl.iitkgp.ac.in/favicon.ico",
 "src": "assets/logos/ndli.ico"
 },
 "nearchive": {
@@ -420,7 +420,7 @@
 "src": "assets/logos/olivetti.png"
 },
 "p1991": {
-"from": "https://icons.duckduckgo.com/ip3/the1991project.com.ico",
+"from": "https://the1991project.com/favicon.ico",
 "src": "assets/logos/p1991.ico"
 },
 "padma": {
@@ -470,6 +470,10 @@
 "rmrl": {
 "from": "https://www.rmrl.in/favicon.ico",
 "src": "assets/logos/rmrl.ico"
+},
+"rothschild": {
+"from": "https://www.rothschildarchive.org/assets/logo-76e7a502.png",
+"src": "assets/logos/rothschild.png"
 },
 "saada": {
 "from": "https://icons.duckduckgo.com/ip3/www.saada.org.ico",
@@ -544,7 +548,7 @@
 "src": "assets/logos/ucla.svg"
 },
 "vat": {
-"from": "https://www.archivioapostolicovaticano.va/favicon.ico",
+"from": "https://www.archivioapostolicovaticano.va/etc/designs/aav/favicon.ico",
 "src": "assets/logos/vat.ico"
 }
 }
